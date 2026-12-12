@@ -282,19 +282,9 @@ a:focus-visible {
 .references a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
 .references a:hover { color: var(--accent-hover); }
 
-.ad-space {
-  display: flex;
-  min-height: 120px;
-  margin: 32px 0 0;
-  align-items: center;
-  justify-content: center;
-  border: 2px dashed #17171780;
-  border-radius: 16px;
-  color: #514c51;
-  font-size: .58rem;
-  font-weight: 700;
-  letter-spacing: .2em;
-}
+.generator-wrap-bottom { margin: 32px auto 0; }
+
+.generator-wrap-bottom .generate-button { min-width: min(100%, 320px); }
 
 .site-footer {
   width: min(100%, 820px);
@@ -398,7 +388,6 @@ a:focus-visible {
   .article-title { letter-spacing: -1px; }
   .article-meta { margin-bottom: 27px; }
   .story-body { font-size: 1rem; line-height: 1.8; }
-  .ad-space { min-height: 100px; }
 }
 
 @media (max-width: 540px) {

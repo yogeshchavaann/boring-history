@@ -139,7 +139,7 @@ function articleHtml(story, stories) {
     '<div class="story-body">' + sections + '</div>',
     '<section class="references"><h2>Sources, consulted</h2><ol>' + sources + '</ol></section>',
     '</article>',
-    '<aside class="ad-space" aria-label="Advertisement space" data-ad-slot="article-bottom"><span>ADVERTISEMENT</span></aside>',
+    '<div class="generator-wrap generator-wrap-bottom"><a class="generate-button" href="' + sitePath("history/" + stories[(stories.findIndex((item) => item.slug === story.slug) + 1) % stories.length].slug + "/") + '" data-generate>Next Boring History</a></div>',
     '</main>',
     footer(),
     '</div>',
