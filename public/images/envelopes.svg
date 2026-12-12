@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">A folded letter and envelope</title>
+<desc id="desc">A sepia line illustration of an envelope, a folded letter and a small wax seal on aged paper.</desc>
+<defs><pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#8b6b45" opacity=".15"/><circle cx="9" cy="10" r=".5" fill="#8b6b45" opacity=".1"/></pattern></defs>
+<rect width="760" height="340" fill="#ddc7a3"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="19" y="18" width="722" height="304" fill="none" stroke="#74583a" stroke-width="1.4" opacity=".55"/>
+<g transform="translate(150 73)" stroke="#5b432c" stroke-width="2.4" stroke-linejoin="round">
+<rect x="0" y="35" width="260" height="164" fill="#e8d8bb"/>
+<path d="M0 35l130 94L260 35M0 199l91-85M260 199l-91-85" fill="none"/>
+<path d="M91 114l39 28 39-28" fill="none" opacity=".55"/>
+<circle cx="130" cy="142" r="13" fill="#b58a5d" stroke-width="1.5"/>
+<path d="M124 142h12M130 136v12" stroke-width="1"/>
+</g>
+<g transform="translate(435 63) rotate(5 75 95)" stroke="#6a5034" stroke-width="2" fill="#efe2ca">
+<path d="M11 9h130v180H11z"/>
+<path d="M11 9l65 47 65-47" fill="none"/>
+<path d="M30 79h92M30 96h92M30 113h80M30 130h89M30 147h76" fill="none" stroke-width="1.2" opacity=".7"/>
+</g>
+<g fill="#705637" font-family="Georgia,serif" text-anchor="middle" opacity=".7"><text x="380" y="295" font-size="13" letter-spacing="4">A SMALL FOLD IN THE POSTAL SYSTEM</text></g>
+</svg>
