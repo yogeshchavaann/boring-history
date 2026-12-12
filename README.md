@@ -43,3 +43,13 @@ Stories are intended to be researched, original, readable historical essays, not
 - Due stories are marked published, committed, built and deployed automatically.
 - The build excludes drafts and future scheduled articles from public routes and the sitemap.
 - This automation publishes content already written and reviewed; it does not invent or research history on a schedule.
+
+
+## Production hosting
+The repository is prepared for Netlify:
+- Import this public GitHub repository in Netlify.
+- The \`netlify.toml\` file sets the build command and publish directory.
+- Netlify automatically supplies the production \`URL\` and \`NETLIFY\` environment variables; the build script uses these to generate root-relative URLs on the Netlify domain.
+- The current GitHub Pages deployment is a development preview, not the preferred long-term host for an ad-supported site.
+
+Netlify Free allows commercial projects, but the current plan has a 300-credit monthly cap and pauses sites at the limit. Monitor bandwidth, deploys and requests before the site begins receiving substantial traffic.
