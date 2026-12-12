@@ -37,7 +37,7 @@ function jsonForInlineScript(value) {
 function commonHead({ title, description, canonical, image, noindex = false }) {
   const canonicalUrl = SITE_URL + canonical;
   const imageTag = image
-    ? '<meta property="og:image" content="' + escapeHtml(SITE_URL + sitePath(image)) + '">'
+    ? '<meta property="og:image" content="' + escapeHtml(SITE_URL + "/" + image) + '">'
     : "";
   return [
     '<!doctype html>',
@@ -110,7 +110,7 @@ function articleHtml(story, stories) {
     "datePublished": story.published,
     "dateModified": story.modified || story.published,
     "mainEntityOfPage": SITE_URL + canonical,
-    "image": SITE_URL + imageUrl,
+    "image": SITE_URL + "/" + story.image,
     "publisher": { "@type": "Organization", "name": "Boring History" }
   };
 
@@ -245,6 +245,6 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
     escapeHtml(item.lastmod) + '</lastmod></url>').join("\n") +
   '\n</urlset>';
 writeFile("sitemap.xml", sitemap);
-writeFile("robots.txt", "User-agent: *\nAllow: /\nDisallow: /assets/\nSitemap: " + SITE_URL + sitePath("sitemap.xml") + "\n");
+writeFile("robots.txt", "User-agent: *\nAllow: /\nSitemap: " + SITE_URL + sitePath("sitemap.xml") + "\n");
 
 console.log("Built " + stories.length + " history pages into " + DIST);
