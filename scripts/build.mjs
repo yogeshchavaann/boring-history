@@ -125,7 +125,7 @@ function articleHtml(story, stories) {
   return [
     commonHead({ title, description, canonical, image: storyImage }),
     '<body>',
-    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '" aria-label="Boring History — surprise me"><span class="brandmark">B</span><span>Boring<span class="brandlight">History</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a><a class="coffee-link" href="https://buymeacoffee.com/yogeshchavan" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee">☕ Buy me a coffee</a></nav></div></header>',
+    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '" aria-label="RandomBoringHistory — surprise me"><span class="brandmark">R</span><span>Random<span class="brandlight">BoringHistory</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a><a class="coffee-link" href="https://buymeacoffee.com/yogeshchavan" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee">☕ Buy me a coffee</a></nav></div></header>',
     '<div class="page-frame">',
     '<main class="reading-column">',
     '<figure class="hero-figure">',
@@ -139,7 +139,7 @@ function articleHtml(story, stories) {
     '<div class="story-body">' + sections + '</div>',
     '<section class="references"><h2>Sources, consulted</h2><ol>' + sources + '</ol></section>',
     '</article>',
-    '<div class="generator-wrap generator-wrap-bottom"><a class="generate-button" href="' + sitePath("history/" + stories[(stories.findIndex((item) => item.slug === story.slug) + 1) % stories.length].slug + "/") + '" data-generate><svg class="shuffle-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m16 3 5 0 0 5M4 20 21 3M16 21h5v-5M15 15l6 6M4 4l5 5m2 2 2 2"/></svg><span>Shuffle</span></a></div>',
+    '<div class="generator-wrap generator-wrap-bottom"><a class="generate-button" href="' + sitePath("history/" + stories[(stories.findIndex((item) => item.slug === story.slug) + 1) % stories.length].slug + "/") + '" data-generate>Next Boring History</a></div>',
     '</main>',
     footer(),
     '</div>',
@@ -155,7 +155,7 @@ function simplePage({ title, description, slug, body }) {
   return [
     commonHead({ title: title + " — Boring History", description, canonical, noindex: false }),
     '<body>',
-    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '"><span class="brandmark">B</span><span>Boring<span class="brandlight">History</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a><a class="coffee-link" href="https://buymeacoffee.com/yogeshchavan" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee">☕ Buy me a coffee</a></nav></div></header>',
+    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '"><span class="brandmark">R</span><span>Random<span class="brandlight">BoringHistory</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a><a class="coffee-link" href="https://buymeacoffee.com/yogeshchavan" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee">☕ Buy me a coffee</a></nav></div></header>',
     '<div class="page-frame">',
     '<main class="reading-column simple-page"><h1 class="article-title">' + escapeHtml(title) + '</h1>',
     body,
