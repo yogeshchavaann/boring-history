@@ -59,6 +59,14 @@
       {
         "title": "Scientific American — The Paper Clip",
         "url": "https://www.scientificamerican.com/article/the-paper-clip/"
+      },
+      {
+        "title": "Google Patents — Samuel B. Fay, US Patent 64,088 (1867)",
+        "url": "https://patents.google.com/patent/US64088A/en"
+      },
+      {
+        "title": "Google Patents — Erlman J. Wright, US Patent 193,389 (1877)",
+        "url": "https://patents.google.com/patent/US193389A/en"
       }
     ],
     "status": "published"
@@ -138,6 +146,10 @@
       {
         "title": "Colonial Williamsburg — Buckles & Buttons",
         "url": "https://museuminteractives.colonialwilliamsburg.org/history/museums/clothingexhibit/museum_learn.cfm"
+      },
+      {
+        "title": "Cooper Hewitt — Button, Button, We've Got the Buttons!",
+        "url": "https://www.cooperhewitt.org/2017/11/01/cooper-hewitt-short-stories-button-button-weve-got-the-buttons/"
       }
     ],
     "status": "published"
@@ -213,6 +225,10 @@
       {
         "title": "Oxford Academic — Domestic Wooden Artefacts: In Britain and Ireland from Neolithic to Viking Times",
         "url": "https://academic.oup.com/liverpool-scholarship-online/book/43475/chapter-abstract/363338205"
+      },
+      {
+        "title": "The Antiquaries Journal — Early Medieval Bone Spoons from Winchester",
+        "url": "https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/early-medieval-bone-spoons-from-winchester/927034E80D1769CD7EFE781AD1D97FB4"
       }
     ],
     "status": "published"
