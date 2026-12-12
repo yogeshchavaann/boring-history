@@ -163,11 +163,19 @@ function simplePage({ title, description, slug, body }) {
 const LIVE_ARCHIVE_FILE = path.join(ROOT, "content", "live-archive.json");
 const BASE_STORIES = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
 const archiveManifest = JSON.parse(fs.readFileSync(LIVE_ARCHIVE_FILE, "utf8"));
-if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(archiveManifest.publishedOn) || !Array.isArray(archiveManifest.files)) {
+if (
+  typeof archiveManifest.publishedOn !== "string" ||
+  archiveManifest.publishedOn.length !== 10 ||
+  Number.isNaN(Date.parse(archiveManifest.publishedOn)) ||
+  !Array.isArray(archiveManifest.files) ||
+  archiveManifest.files.length !== 30
+) {
   throw new Error("The live archive manifest is invalid.");
 }
 const archivedStories = archiveManifest.files.map((relativePath) => {
-  if (!/^content\\/drafts\\/\\d{3}-[a-z0-9-]+\\.json$/.test(relativePath)) {
+  const archivePrefix = "content/drafts/";
+  const filename = relativePath.startsWith(archivePrefix) ? relativePath.slice(archivePrefix.length) : "";
+  if (!/^[0-9]{3}-[a-z0-9-]+[.]json$/.test(filename)) {
     throw new Error("Invalid live archive path: " + relativePath);
   }
   const storyPath = path.join(ROOT, relativePath);
