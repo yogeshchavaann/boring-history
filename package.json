@@ -1,0 +1,12 @@
+{
+  "name": "boring-history",
+  "version": "1.0.0",
+  "private": true,
+  "description": "One unexpectedly long, deliberately ordinary history at a time.",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
