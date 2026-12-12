@@ -6,7 +6,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const STORIES_FILE = path.join(ROOT, "content", "stories.json");
 const BASE_PATH = (process.env.BASE_PATH || "/boring-history").replace(/\/+$/, "");
-const SITE_URL = (process.env.SITE_URL || "https://yogeshchavaann.github.io/boring-history").replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://yogeshchavaann.github.io").replace(/\/+$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function escapeHtml(value = "") {
@@ -35,9 +35,9 @@ function jsonForInlineScript(value) {
 }
 
 function commonHead({ title, description, canonical, image, noindex = false }) {
-  const canonicalUrl = SITE_URL + canonical;
+  const canonicalUrl = SITE_URL + sitePath(canonical);
   const imageTag = image
-    ? '<meta property="og:image" content="' + escapeHtml(SITE_URL + "/" + image) + '">'
+    ? '<meta property="og:image" content="' + escapeHtml(SITE_URL + sitePath(image)) + '">'
     : "";
   return [
     '<!doctype html>',
@@ -109,8 +109,8 @@ function articleHtml(story, stories) {
     "description": story.description,
     "datePublished": story.published,
     "dateModified": story.modified || story.published,
-    "mainEntityOfPage": SITE_URL + canonical,
-    "image": SITE_URL + "/" + story.image,
+    "mainEntityOfPage": SITE_URL + sitePath(canonical),
+    "image": SITE_URL + sitePath(story.image),
     "publisher": { "@type": "Organization", "name": "Boring History" }
   };
 
@@ -230,7 +230,7 @@ writeFile("contact/index.html", simplePage({
 }));
 
 const urls = [
-  { loc: SITE_URL + "/", lastmod: TODAY },
+  { loc: SITE_URL + sitePath(""), lastmod: TODAY },
   { loc: SITE_URL + sitePath("about/"), lastmod: TODAY },
   { loc: SITE_URL + sitePath("privacy/"), lastmod: TODAY },
   { loc: SITE_URL + sitePath("contact/"), lastmod: TODAY },
