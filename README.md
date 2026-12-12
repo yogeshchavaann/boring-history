@@ -35,3 +35,11 @@ One-time setup: in GitHub, open **Settings → Pages** and set **Build and deplo
 
 ## Editorial standard
 Stories are intended to be researched, original, readable historical essays, not automatically generated filler. Keep claims proportionate to the sources, include references at the end, and review an article before committing it.
+
+
+## Scheduled publishing queue
+- Put reviewed stories in \`content/stories.json\` with \`status: "scheduled"\` and an ISO \`publishAt\` timestamp.
+- A weekly GitHub Actions run checks the queue every Sunday at 04:30 UTC (10:00 India time).
+- Due stories are marked published, committed, built and deployed automatically.
+- The build excludes drafts and future scheduled articles from public routes and the sitemap.
+- This automation publishes content already written and reviewed; it does not invent or research history on a schedule.
