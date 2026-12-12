@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">An old-fashioned umbrella and parasol</title>
+<desc id="desc">A sepia line illustration of an open parasol and a closed umbrella leaning beside it.</desc>
+<defs><pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#8b6b45" opacity=".15"/><circle cx="9" cy="10" r=".5" fill="#8b6b45" opacity=".1"/></pattern></defs>
+<rect width="760" height="340" fill="#ddc7a3"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="19" y="18" width="722" height="304" fill="none" stroke="#74583a" stroke-width="1.4" opacity=".55"/>
+<g stroke="#5a432c" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M170 151Q280 20 390 151Q352 133 320 151Q280 133 242 151Q205 132 170 151Z" fill="#cbb18a" stroke-width="2.5"/>
+<path d="M280 151V270q0 22 17 22q15 0 15-18" stroke-width="4"/>
+<path d="M280 151L207 151M280 151L242 151M280 151L320 151M280 151L353 151" stroke-width="1.4" opacity=".7"/>
+<path d="M207 151l73-131 73 131M242 151l38-131 40 131" stroke-width="1" opacity=".55"/>
+<path d="M475 91l51 4-4 142-45-2z" fill="#d3bc98" stroke-width="2.5"/>
+<path d="M475 91l23-40 28 44M482 237l-7 24 47 2 0-28" stroke-width="2"/>
+<path d="M500 237v44q0 18 15 18q13 0 13-13" stroke-width="4"/>
+<path d="M488 106l-5 115M499 105l-4 116M510 106l-3 115M521 108l-2 113" stroke-width="1" opacity=".6"/>
+</g>
+<g fill="#705637" font-family="Georgia,serif" text-anchor="middle" opacity=".7"><text x="380" y="295" font-size="13" letter-spacing="4">A LITTLE ROOF TO CARRY BY HAND</text></g>
+</svg>
