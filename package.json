@@ -5,7 +5,8 @@
   "description": "One unexpectedly long, deliberately ordinary history at a time.",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "publish:scheduled": "node scripts/publish-scheduled.mjs"
+    "publish:scheduled": "node scripts/publish-scheduled.mjs",
+    "check": "node scripts/check-output.mjs"
   },
   "engines": {
     "node": ">=20"
