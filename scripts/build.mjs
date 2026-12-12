@@ -7,6 +7,7 @@ const DIST = path.join(ROOT, "dist");
 const STORIES_FILE = path.join(ROOT, "content", "stories.json");
 const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" ? "" : "/boring-history")).replace(/\/+$/, "");
 const SITE_URL = (process.env.SITE_URL || process.env.URL || "https://yogeshchavaann.github.io").replace(/\/+$/, "");
+const ASSET_VERSION = (process.env.GITHUB_SHA || "dev").slice(0, 12);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function escapeHtml(value = "") {
@@ -28,6 +29,10 @@ function writeFile(relativePath, content) {
 function sitePath(relativePath = "") {
   const clean = relativePath.replace(/^\/+/, "");
   return (BASE_PATH || "") + (clean ? "/" + clean : "/");
+}
+
+function assetPath(relativePath) {
+  return sitePath(relativePath) + "?v=" + ASSET_VERSION;
 }
 
 function jsonForInlineScript(value) {
@@ -58,7 +63,7 @@ function commonHead({ title, description, canonical, image, noindex = false }) {
     imageTag,
     '<meta name="twitter:card" content="' + (image ? "summary_large_image" : "summary") + '">',
     '<link rel="icon" type="image/svg+xml" href="' + sitePath("images/favicon.svg") + '">',
-    '<link rel="stylesheet" href="' + sitePath("assets/site.css") + '">',
+    '<link rel="stylesheet" href="' + assetPath("assets/site.css") + '">',
     '</head>'
   ].join("\n");
 }
@@ -86,7 +91,7 @@ function configScript(stories, currentSlug) {
   return '<script>window.BH_BASE_PATH=' + jsonForInlineScript(BASE_PATH) +
     ';window.BH_STORIES=' + jsonForInlineScript(index) +
     ';window.BH_CURRENT_SLUG=' + jsonForInlineScript(currentSlug || "") + ';</script>' +
-    '<script src="' + sitePath("assets/site.js") + '" defer></script>';
+    '<script src="' + assetPath("assets/site.js") + '" defer></script>';
 }
 
 function articleHtml(story, stories) {
