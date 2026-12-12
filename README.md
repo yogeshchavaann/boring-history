@@ -33,13 +33,13 @@ Add a reviewed story object to `content/stories.json` with:
 
 Place its final illustration in `public/images/`. A build automatically creates a permanent article page, adds published stories to the random generator, and includes their URLs in the XML sitemap. Drafts and future scheduled stories are excluded from public routes and the sitemap.
 
-## Imported draft archive
+## Imported article archive
 
-The folder `content/drafts/` contains 30 separate JSON essay records numbered `001`–`030`, imported from the two Boring History PDF installments. Each essay is stored in its own file so it can be edited, reviewed, or promoted independently. The folder is not read by the website build and is kept separate from `content/stories.json`, so this import cannot change the live random-reading pool by accident.
+The folder `content/drafts/` preserves 30 separate JSON essay records numbered `001`–`030`, imported from the two Boring History PDF installments. Each essay remains in its own file, retaining the supplied text, section headings, source list, illustration brief, and editorial notes.
 
-All 30 records are marked `status: "draft"` and `published: null`. Article text, section headings, source lists, illustration briefs, and import notes are retained. A few subjects overlap with another imported essay or an existing published story; those entries carry editorial review notes. Review each essay and its source URLs, prepare its final illustration, and only then move an approved record into `content/stories.json` for scheduled or direct publication.
+The explicit `content/live-archive.json` manifest activates these 30 records in the public build with a publication date of 12 December 2026. Only files listed in that manifest enter the live article pool; new files added to `content/drafts/` remain unpublished unless deliberately added to the manifest. The existing five records in `content/stories.json` are not rewritten, and the two future scheduled stories keep their original release dates.
 
-The shared `images/history-engraving.svg` is a temporary placeholder for the imported drafts, not a final article illustration.
+Some essays carry editorial notes about overlapping subjects. They are included in the requested live pool, and those notes remain in the source records for later review. The shared `images/history-engraving.svg` is a temporary illustration placeholder used by these 30 imported essays; replace it with individual illustrations during the later content update.
 
 ## Publishing workflow
 

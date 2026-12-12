@@ -4,7 +4,23 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
-const allStories = JSON.parse(fs.readFileSync(path.join(root, "content", "stories.json"), "utf8"));
+const baseStories = JSON.parse(fs.readFileSync(path.join(root, "content", "stories.json"), "utf8"));
+const archiveManifest = JSON.parse(fs.readFileSync(path.join(root, "content", "live-archive.json"), "utf8"));
+if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(archiveManifest.publishedOn) || !Array.isArray(archiveManifest.files)) {
+  throw new Error("The live archive manifest is invalid.");
+}
+const archivedStories = archiveManifest.files.map((relativePath) => {
+  if (!/^content\\/drafts\\/\\d{3}-[a-z0-9-]+\\.json$/.test(relativePath)) {
+    throw new Error("Invalid live archive path: " + relativePath);
+  }
+  const storyPath = path.join(root, relativePath);
+  if (!fs.existsSync(storyPath)) {
+    throw new Error("Missing live archive story: " + relativePath);
+  }
+  const story = JSON.parse(fs.readFileSync(storyPath, "utf8"));
+  return { ...story, status: "published", published: story.published || archiveManifest.publishedOn };
+});
+const allStories = [...baseStories, ...archivedStories];
 const published = allStories.filter((story) =>
   !["scheduled", "draft", "archived"].includes(story.status || "published")
 );

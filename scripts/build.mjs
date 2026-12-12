@@ -160,8 +160,25 @@ function simplePage({ title, description, slug, body }) {
   ].join("\n");
 }
 
-const allStories = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
-if (!Array.isArray(allStories) || allStories.length < 2) {
+const LIVE_ARCHIVE_FILE = path.join(ROOT, "content", "live-archive.json");
+const BASE_STORIES = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
+const archiveManifest = JSON.parse(fs.readFileSync(LIVE_ARCHIVE_FILE, "utf8"));
+if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(archiveManifest.publishedOn) || !Array.isArray(archiveManifest.files)) {
+  throw new Error("The live archive manifest is invalid.");
+}
+const archivedStories = archiveManifest.files.map((relativePath) => {
+  if (!/^content\\/drafts\\/\\d{3}-[a-z0-9-]+\\.json$/.test(relativePath)) {
+    throw new Error("Invalid live archive path: " + relativePath);
+  }
+  const storyPath = path.join(ROOT, relativePath);
+  if (!fs.existsSync(storyPath)) {
+    throw new Error("Missing live archive story: " + relativePath);
+  }
+  const story = JSON.parse(fs.readFileSync(storyPath, "utf8"));
+  return { ...story, status: "published", published: story.published || archiveManifest.publishedOn };
+});
+const allStories = [...BASE_STORIES, ...archivedStories];
+if (!Array.isArray(BASE_STORIES) || BASE_STORIES.length < 2) {
   throw new Error("Add at least two stories before building the random generator.");
 }
 const stories = allStories.filter((story) =>
@@ -265,4 +282,5 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
 writeFile("sitemap.xml", sitemap);
 writeFile("robots.txt", "User-agent: *\nAllow: /\nSitemap: " + SITE_URL + sitePath("sitemap.xml") + "\n");
 
+console.log("Included " + archivedStories.length + " activated archive articles.");
 console.log("Built " + stories.length + " history pages into " + DIST);
