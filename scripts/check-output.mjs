@@ -43,6 +43,12 @@ function read(relative) {
   return fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "";
 }
 
+function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
 check(published.length >= 2, "At least two published stories are required.");
 read("index.html");
 read("sitemap.xml");
@@ -56,7 +62,7 @@ const sitemap = read("sitemap.xml");
 for (const story of published) {
   const articlePath = "history/" + story.slug + "/index.html";
   const html = read(articlePath);
-  check(html.includes("<h1 class=\"article-title\">" + story.title), "Missing article H1: " + story.slug);
+  check(html.includes("<h1 class=\"article-title\">" + escapeHtml(story.title)), "Missing article H1: " + story.slug);
   check(html.includes('rel="canonical"'), "Missing canonical URL: " + story.slug);
   check(html.includes('name="description"'), "Missing meta description: " + story.slug);
   check(html.includes('"@type":"Article"'), "Missing Article structured data: " + story.slug);
