@@ -1,0 +1,250 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const DIST = path.join(ROOT, "dist");
+const STORIES_FILE = path.join(ROOT, "content", "stories.json");
+const BASE_PATH = (process.env.BASE_PATH || "/boring-history").replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || "https://yogeshchavaann.github.io/boring-history").replace(/\/+$/, "");
+const TODAY = new Date().toISOString().slice(0, 10);
+
+function escapeHtml(value = "") {
+  return String(value).replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
+}
+
+function safeSlug(value) {
+  return /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
+}
+
+function writeFile(relativePath, content) {
+  const destination = path.join(DIST, relativePath);
+  fs.mkdirSync(path.dirname(destination), { recursive: true });
+  fs.writeFileSync(destination, content, "utf8");
+}
+
+function sitePath(relativePath = "") {
+  const clean = relativePath.replace(/^\/+/, "");
+  return (BASE_PATH || "") + (clean ? "/" + clean : "/");
+}
+
+function jsonForInlineScript(value) {
+  return JSON.stringify(value).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
+}
+
+function commonHead({ title, description, canonical, image, noindex = false }) {
+  const canonicalUrl = SITE_URL + canonical;
+  const imageTag = image
+    ? '<meta property="og:image" content="' + escapeHtml(SITE_URL + sitePath(image)) + '">'
+    : "";
+  return [
+    '<!doctype html>',
+    '<html lang="en">',
+    '<head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<title>' + escapeHtml(title) + '</title>',
+    '<meta name="description" content="' + escapeHtml(description) + '">',
+    '<link rel="canonical" href="' + escapeHtml(canonicalUrl) + '">',
+    noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large">',
+    '<meta property="og:type" content="article">',
+    '<meta property="og:site_name" content="Boring History">',
+    '<meta property="og:title" content="' + escapeHtml(title) + '">',
+    '<meta property="og:description" content="' + escapeHtml(description) + '">',
+    '<meta property="og:url" content="' + escapeHtml(canonicalUrl) + '">',
+    imageTag,
+    '<meta name="twitter:card" content="' + (image ? "summary_large_image" : "summary") + '">',
+    '<link rel="icon" type="image/svg+xml" href="' + sitePath("images/favicon.svg") + '">',
+    '<link rel="stylesheet" href="' + sitePath("assets/site.css") + '">',
+    '</head>'
+  ].join("\n");
+}
+
+function footer() {
+  return [
+    '<footer class="site-footer">',
+    '<span>There is, of course, more history.</span>',
+    '<nav aria-label="Site information">',
+    '<a href="' + sitePath("about/") + '">About</a>',
+    '<a href="' + sitePath("privacy/") + '">Privacy</a>',
+    '<a href="' + sitePath("contact/") + '">Contact</a>',
+    '</nav>',
+    '</footer>'
+  ].join("\n");
+}
+
+function configScript(stories, currentSlug) {
+  const index = stories.map((story) => ({
+    slug: story.slug,
+    url: sitePath("history/" + story.slug + "/"),
+    title: story.title
+  }));
+  return '<script>window.BH_BASE_PATH=' + jsonForInlineScript(BASE_PATH) +
+    ';window.BH_STORIES=' + jsonForInlineScript(index) +
+    ';window.BH_CURRENT_SLUG=' + jsonForInlineScript(currentSlug || "") + ';</script>' +
+    '<script src="' + sitePath("assets/site.js") + '" defer></script>';
+}
+
+function articleHtml(story, stories) {
+  const title = story.title + " — Boring History";
+  const description = story.description;
+  const canonical = "/history/" + story.slug + "/";
+  const imageUrl = sitePath(story.image);
+  const sections = story.sections.map((section) => {
+    const paragraphs = section.paragraphs.map((paragraph) => '<p>' + escapeHtml(paragraph) + '</p>').join("\n");
+    return '<section class="story-section"><h2>' + escapeHtml(section.heading) + '</h2>' + paragraphs + '</section>';
+  }).join("\n");
+
+  const sources = story.sources.map((source, index) =>
+    '<li><a href="' + escapeHtml(source.url) + '" target="_blank" rel="noopener noreferrer">' +
+    escapeHtml(source.title) + '</a></li>'
+  ).join("\n");
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": story.title,
+    "description": story.description,
+    "datePublished": story.published,
+    "dateModified": story.modified || story.published,
+    "mainEntityOfPage": SITE_URL + canonical,
+    "image": SITE_URL + imageUrl,
+    "publisher": { "@type": "Organization", "name": "Boring History" }
+  };
+
+  return [
+    commonHead({ title, description, canonical, image: story.image }),
+    '<body>',
+    '<div class="page-frame">',
+    '<header class="masthead"><a href="' + sitePath("") + '" aria-label="Boring History — surprise me"><span class="wordmark">BORING HISTORY.</span></a></header>',
+    '<main class="reading-column">',
+    '<figure class="hero-figure">',
+    '<img class="hero-image" src="' + imageUrl + '" alt="' + escapeHtml(story.imageAlt) + '" width="760" height="340" fetchpriority="high">',
+    '</figure>',
+    '<div class="generator-wrap"><button class="generate-button" type="button" data-generate>Generate Another Boring History</button></div>',
+    '<article>',
+    '<h1 class="article-title">' + escapeHtml(story.title) + '</h1>',
+    '<p class="dek">' + escapeHtml(story.description) + '</p>',
+    '<div class="article-meta">' + escapeHtml(story.published) + ' <span aria-hidden="true">·</span> ' + escapeHtml(story.readingTime || "A slow read") + '</div>',
+    '<div class="story-body">' + sections + '</div>',
+    '<section class="references"><h2>Sources, consulted</h2><ol>' + sources + '</ol></section>',
+    '</article>',
+    '<aside class="ad-space" aria-label="Advertisement space" data-ad-slot="article-bottom"><span>ADVERTISEMENT</span></aside>',
+    '</main>',
+    footer(),
+    '</div>',
+    '<script type="application/ld+json">' + JSON.stringify(schema).replace(/</g, "\\u003c") + '</script>',
+    configScript(stories, story.slug),
+    '</body>',
+    '</html>'
+  ].join("\n");
+}
+
+function simplePage({ title, description, slug, body }) {
+  const canonical = slug ? "/" + slug + "/" : "/";
+  return [
+    commonHead({ title: title + " — Boring History", description, canonical, noindex: false }),
+    '<body><div class="page-frame">',
+    '<header class="masthead"><a href="' + sitePath("") + '"><span class="wordmark">BORING HISTORY.</span></a></header>',
+    '<main class="reading-column simple-page"><h1 class="article-title">' + escapeHtml(title) + '</h1>',
+    body,
+    '<p class="return-line"><a href="' + sitePath("") + '">Return to an entirely different piece of history.</a></p>',
+    '</main>',
+    footer(),
+    '</div>',
+    configScript([], ""),
+    '</body></html>'
+  ].join("\n");
+}
+
+const stories = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
+if (!Array.isArray(stories) || stories.length < 2) {
+  throw new Error("Add at least two stories before building the random generator.");
+}
+const seen = new Set();
+for (const story of stories) {
+  if (!story.slug || !safeSlug(story.slug) || seen.has(story.slug)) {
+    throw new Error("Every story needs a unique lowercase hyphenated slug.");
+  }
+  if (!story.title || !story.description || !Array.isArray(story.sections) || !story.sources?.length) {
+    throw new Error("Story is missing required editorial fields: " + story.slug);
+  }
+  seen.add(story.slug);
+}
+
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.mkdirSync(DIST, { recursive: true });
+fs.cpSync(path.join(ROOT, "public"), DIST, { recursive: true });
+fs.mkdirSync(path.join(DIST, "assets"), { recursive: true });
+fs.copyFileSync(path.join(ROOT, "src", "site.css"), path.join(DIST, "assets", "site.css"));
+fs.copyFileSync(path.join(ROOT, "src", "site.js"), path.join(DIST, "assets", "site.js"));
+writeFile("assets/stories.json", JSON.stringify(stories.map((story) => ({
+  slug: story.slug,
+  title: story.title,
+  url: sitePath("history/" + story.slug + "/")
+})), null, 2));
+
+for (const story of stories) {
+  writeFile("history/" + story.slug + "/index.html", articleHtml(story, stories));
+}
+
+const firstStoryUrl = sitePath("history/" + stories[0].slug + "/");
+const rootHtml = [
+  commonHead({
+    title: "Boring History — The Past, Without the Excitement",
+    description: "One unexpectedly long, deliberately ordinary history at a time.",
+    canonical: "/",
+    noindex: true
+  }),
+  '<body class="random-entry">',
+  '<main class="entry-message"><p class="wordmark">BORING HISTORY.</p><p>Finding something suitably uneventful…</p>',
+  '<noscript><p><a href="' + firstStoryUrl + '">Read a random piece of boring history</a></p></noscript></main>',
+  configScript(stories, ""),
+  '</body></html>'
+].join("\n");
+writeFile("index.html", rootHtml);
+
+const aboutBody = '<p>Boring History is a small corner of the internet devoted to the ordinary details of the past: everyday objects, routines, materials, habits and administrative arrangements that rarely receive dramatic treatment.</p><p>There are no topic menus and no list of recommendations. Open the site and it will choose one story for you. When you finish, or simply feel like changing the subject, generate another.</p><p>We aim to publish careful, readable accounts supported by references. History is rarely as tidy as a short summary makes it seem, so uncertainty and disagreement should be acknowledged where they matter.</p>';
+const privacyBody = '<p>This site is designed to work without user accounts, forms, or a first-party tracking system. The static pages do not intentionally set analytics or advertising cookies.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information such as request data and server logs to deliver and secure the service. Please consult GitHub\\u2019s privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>';
+const contactBody = '<p>Found an error, have a correction, or want to point us toward a useful historical source? We welcome careful corrections and relevant references.</p><p>The project currently accepts contact through its <a href="https://github.com/yogeshchavaann/boring-history/issues" target="_blank" rel="noopener noreferrer">public GitHub issue tracker</a>.</p><p>Please include the article title and the source that supports your correction.</p>';
+
+writeFile("about/index.html", simplePage({
+  title: "About this uneventful website",
+  description: "What Boring History is and how its random reading experience works.",
+  slug: "about",
+  body: aboutBody
+}));
+writeFile("privacy/index.html", simplePage({
+  title: "Privacy",
+  description: "The Boring History privacy information.",
+  slug: "privacy",
+  body: privacyBody
+}));
+writeFile("contact/index.html", simplePage({
+  title: "Contact and corrections",
+  description: "How to send a correction or suggest a historical source.",
+  slug: "contact",
+  body: contactBody
+}));
+
+const urls = [
+  { loc: SITE_URL + "/", lastmod: TODAY },
+  { loc: SITE_URL + sitePath("about/"), lastmod: TODAY },
+  { loc: SITE_URL + sitePath("privacy/"), lastmod: TODAY },
+  { loc: SITE_URL + sitePath("contact/"), lastmod: TODAY },
+  ...stories.map((story) => ({
+    loc: SITE_URL + sitePath("history/" + story.slug + "/"),
+    lastmod: story.modified || story.published || TODAY
+  }))
+];
+const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+  urls.map((item) => '  <url><loc>' + escapeHtml(item.loc) + '</loc><lastmod>' +
+    escapeHtml(item.lastmod) + '</lastmod></url>').join("\n") +
+  '\n</urlset>';
+writeFile("sitemap.xml", sitemap);
+writeFile("robots.txt", "User-agent: *\nAllow: /\nDisallow: /assets/\nSitemap: " + SITE_URL + sitePath("sitemap.xml") + "\n");
+
+console.log("Built " + stories.length + " history pages into " + DIST);
