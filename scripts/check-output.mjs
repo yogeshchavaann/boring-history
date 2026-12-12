@@ -33,6 +33,10 @@ const published = allStories.filter((story) =>
   !["scheduled", "draft", "archived"].includes(story.status || "published")
 );
 
+const IS_CLOUDFLARE_PAGES = process.env.CF_PAGES === "1";
+const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" || IS_CLOUDFLARE_PAGES ? "" : "/boring-history")).replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || (IS_CLOUDFLARE_PAGES ? "https://randomboringhistory.pages.dev" : (process.env.URL || "https://yogeshchavaann.github.io"))).replace(/\/+$/, "");
+
 const failures = [];
 function check(condition, message) {
   if (!condition) failures.push(message);
@@ -51,6 +55,9 @@ function escapeHtml(value = "") {
 
 check(published.length >= 2, "At least two published stories are required.");
 read("index.html");
+const notFound = read("404.html");
+check(notFound.includes('name="robots" content="noindex,follow"'), "404 page should be marked noindex.");
+check(notFound.includes("This page has wandered off."), "Missing custom 404 message.");
 read("sitemap.xml");
 read("robots.txt");
 read("about/index.html");
@@ -63,7 +70,9 @@ for (const story of published) {
   const articlePath = "history/" + story.slug + "/index.html";
   const html = read(articlePath);
   check(html.includes("<h1 class=\"article-title\">" + escapeHtml(story.title)), "Missing article H1: " + story.slug);
-  check(html.includes('rel="canonical"'), "Missing canonical URL: " + story.slug);
+  const expectedCanonical = SITE_URL + BASE_PATH + "/history/" + story.slug + "/";
+  check(html.includes('<link rel="canonical" href="' + escapeHtml(expectedCanonical) + '">'), "Incorrect canonical URL: " + story.slug);
+  check(sitemap.includes("<loc>" + escapeHtml(expectedCanonical) + "</loc>"), "Incorrect sitemap URL: " + story.slug);
   check(html.includes('name="description"'), "Missing meta description: " + story.slug);
   check(html.includes('"@type":"Article"'), "Missing Article structured data: " + story.slug);
   check(html.includes("Sources, consulted"), "Missing visible source list: " + story.slug);

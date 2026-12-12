@@ -5,9 +5,11 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const STORIES_FILE = path.join(ROOT, "content", "stories.json");
-const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" ? "" : "/boring-history")).replace(/\/+$/, "");
-const SITE_URL = (process.env.SITE_URL || process.env.URL || "https://yogeshchavaann.github.io").replace(/\/+$/, "");
-const ASSET_VERSION = (process.env.GITHUB_SHA || "dev").slice(0, 12);
+const IS_CLOUDFLARE_PAGES = process.env.CF_PAGES === "1";
+const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" || IS_CLOUDFLARE_PAGES ? "" : "/boring-history")).replace(/\/+$/, "");
+const DEFAULT_SITE_URL = IS_CLOUDFLARE_PAGES ? "https://randomboringhistory.pages.dev" : (process.env.URL || "https://yogeshchavaann.github.io");
+const SITE_URL = (process.env.SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, "");
+const ASSET_VERSION = (process.env.GITHUB_SHA || process.env.CF_PAGES_COMMIT_SHA || "dev").slice(0, 12);
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function escapeHtml(value = "") {
@@ -249,8 +251,30 @@ const rootHtml = [
 ].join("\n");
 writeFile("index.html", rootHtml);
 
+const notFoundHtml = [
+  commonHead({
+    title: "404 — Page not found | RandomBoringHistory",
+    description: "This page could not be found. Choose a random history instead.",
+    canonical: "/404.html",
+    noindex: true
+  }),
+  '<body>',
+  '<main class="entry-message">',
+  '<p class="entry-mark"><span class="brandmark">R</span> RANDOMBORINGHISTORY</p>',
+  '<h1 class="article-title">This page has wandered off.</h1>',
+  '<p>There are plenty of other quiet corners of history to explore.</p>',
+  '<a class="generate-button" href="' + firstStoryUrl + '">Read a random history</a>',
+  '</main>',
+  '</body>',
+  '</html>'
+].join("\n");
+writeFile("404.html", notFoundHtml);
+
 const aboutBody = '<p>Boring History is a small corner of the internet devoted to the ordinary details of the past: everyday objects, routines, materials, habits and administrative arrangements that rarely receive dramatic treatment.</p><p>There are no topic menus and no list of recommendations. Open the site and it will choose one story for you. When you finish, or simply feel like changing the subject, generate another.</p><p>We aim to publish careful, readable accounts supported by references. History is rarely as tidy as a short summary makes it seem, so uncertainty and disagreement should be acknowledged where they matter.</p><p>Stories are prepared before publication and are not generated live in response to a visit. Our small publishing queue releases reviewed articles on a schedule.</p>';
-const privacyBody = "<p>This site does not require accounts, forms or personal information to read its articles. It does not currently use advertising cookies or third-party analytics.</p><p>The site's typography uses DM Sans and Space Grotesk through Google Fonts. Your browser may contact Google's font servers to retrieve these fonts; system sans-serif fonts are used as a fallback if they are unavailable. Please consult Google's privacy information for details about its processing.</p><p>The Shuffle button uses browser session storage to remember a small number of recently viewed article slugs during the current tab session. This helps avoid showing the same story repeatedly. The list stays in your browser and is cleared when the tab session ends; it is not sent to the site.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information, such as request data and server logs, to deliver and secure the service. Please consult GitHub's privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>";
+const hostingDisclosure = IS_CLOUDFLARE_PAGES
+  ? "<p>The primary site is hosted using Cloudflare Pages. Cloudflare may process technical information, such as request data and server logs, to deliver and secure the service. Please consult Cloudflare's privacy policy for details about its processing.</p>"
+  : "<p>The development preview is hosted using GitHub Pages. GitHub may process technical information, such as request data and server logs, to deliver and secure the service. Please consult GitHub's privacy statement for details about its processing.</p>";
+const privacyBody = "<p>This site does not require accounts, forms or personal information to read its articles. It does not currently use advertising cookies or third-party analytics.</p><p>The site's typography uses DM Sans and Space Grotesk through Google Fonts. Your browser may contact Google's font servers to retrieve these fonts; system sans-serif fonts are used as a fallback if they are unavailable. Please consult Google's privacy information for details about its processing.</p><p>The Shuffle button uses browser session storage to remember a small number of recently viewed article slugs during the current tab session. This helps avoid showing the same story repeatedly. The list stays in your browser and is cleared when the tab session ends; it is not sent to the site.</p>" + hostingDisclosure + "<p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>";
 const contactBody = '<p>Found an error, have a correction, or want to point us toward a useful historical source? We welcome careful corrections and relevant references.</p><p>The project currently accepts contact through its <a href="https://github.com/yogeshchavaann/boring-history/issues" target="_blank" rel="noopener noreferrer">public GitHub issue tracker</a>.</p><p>Please include the article title and the source that supports your correction.</p>';
 
 writeFile("about/index.html", simplePage({

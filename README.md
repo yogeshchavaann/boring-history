@@ -1,6 +1,6 @@
 # Boring History
 
-An intentionally plain, randomised history-reading website. Visitors are shown one long-form article at a time; the only primary action is **Generate Another Boring History**.
+An intentionally plain, randomised history-reading website. Visitors are shown one long-form article at a time; the primary action is **Shuffle**.
 
 ## Stack
 
@@ -19,7 +19,7 @@ npm run build
 npm run check
 ```
 
-The generated website is written to `dist/`. For a local preview, serve that folder with any static file server. The default build uses the GitHub Pages project path `/boring-history`; the workflow supplies the matching base path and canonical site URL.
+The generated website is written to `dist/`. For a local preview, serve that folder with any static file server. The default local build uses the GitHub Pages project path `/boring-history`. When Cloudflare Pages sets `CF_PAGES=1`, the build automatically switches to root-relative paths and uses `https://randomboringhistory.pages.dev` as its default canonical origin.
 
 ## Adding and publishing a story
 
@@ -39,11 +39,11 @@ The folder `content/drafts/` preserves 30 separate JSON essay records numbered `
 
 The explicit `content/live-archive.json` manifest activates these 30 records in the public build with a publication date of 12 December 2026. Only files listed in that manifest enter the live article pool; new files added to `content/drafts/` remain unpublished unless deliberately added to the manifest. The existing five records in `content/stories.json` are not rewritten, and the two future scheduled stories keep their original release dates.
 
-Some essays carry editorial notes about overlapping subjects. They are included in the requested live pool, and those notes remain in the source records for later review. The shared `images/history-engraving.svg` is a temporary illustration placeholder used by these 30 imported essays; replace it with individual illustrations during the later content update.
+Some essays carry editorial notes about overlapping subjects. They are included in the requested live pool, and those notes remain in the source records for later review. Each imported essay now has its own subject-specific engraved SVG illustration in `public/images/`, mapped automatically from its article slug.
 
 ## Publishing workflow
 
-Every push to `main` triggers the GitHub Actions workflow in `.github/workflows/deploy.yml`. The workflow builds the static site, runs output checks, and deploys to GitHub Pages.
+Every push to `main` triggers the GitHub Actions workflow in `.github/workflows/deploy.yml`. It first builds and validates the Cloudflare Pages version, then builds and deploys the GitHub Pages development preview. Cloudflare Pages can separately connect to this same GitHub repository and deploy `dist/` on every push.
 
 One-time setup: in GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
 
@@ -53,8 +53,10 @@ A separate weekly workflow checks scheduled stories every Sunday at 04:30 UTC (1
 
 Stories should be researched, original, readable historical essays, not automatically generated filler. Keep claims proportionate to the evidence, include references at the end, distinguish documented facts from interpretation, and acknowledge uncertainty where relevant. Review each article and source before publication.
 
-## Production hosting plan
+## Hosting and monetisation plan
 
-GitHub Pages is the temporary development preview, not the planned long-term host for an ad-supported site. When the site is ready for monetisation, the plan is to use **GoDaddy Linux Web Hosting with cPanel** and connect the chosen domain there.
+Cloudflare Pages is the planned free primary host, using the project address `https://randomboringhistory.pages.dev`. GitHub Pages remains a development preview. No paid domain or hosting package is required for the initial public launch.
 
-The static build output in `dist/` will be uploaded to the primary domain's `public_html` directory. The production build will use `BASE_PATH=""` and `SITE_URL` set to the final owned domain. The deployment can later be automated over SSH/SFTP using GitHub Actions secrets; hosting credentials must never be committed to this repository or shared in source files. No GoDaddy hosting or domain has been configured yet.
+Cloudflare Pages Git integration settings: production branch `main`, build command `npm run build`, and build output directory `dist`. The build detects the `CF_PAGES=1` environment variable and switches to root-relative paths automatically. Its default canonical origin is `https://randomboringhistory.pages.dev`; if the Cloudflare project name changes, set the `SITE_URL` production environment variable to the actual `pages.dev` origin.
+
+Google AdSense should only be added after the Cloudflare deployment is live and the site has been reviewed for content quality, navigation, privacy disclosures and policy compliance. Publisher IDs, verification tags and `ads.txt` entries must come from the user's own AdSense account and must never be guessed or committed as placeholders.

@@ -39,13 +39,21 @@ jobs:
             git push
           fi
 
-      - name: Build static website
+      - name: Validate Cloudflare Pages build
+        run: |
+          npm run build
+          npm run check
+        env:
+          CF_PAGES: "1"
+          SITE_URL: https://randomboringhistory.pages.dev
+
+      - name: Build GitHub Pages development preview
         run: node scripts/build.mjs
         env:
           SITE_URL: https://yogeshchavaann.github.io
           BASE_PATH: /boring-history
 
-      - name: Validate generated pages, metadata, assets and sitemap
+      - name: Validate GitHub Pages preview
         run: node scripts/check-output.mjs
 
       - name: Upload Pages artifact
