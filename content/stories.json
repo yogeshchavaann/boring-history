@@ -60,7 +60,8 @@
         "title": "Scientific American — The Paper Clip",
         "url": "https://www.scientificamerican.com/article/the-paper-clip/"
       }
-    ]
+    ],
+    "status": "published"
   },
   {
     "slug": "buttons-before-they-became-useful",
@@ -138,7 +139,8 @@
         "title": "Colonial Williamsburg — Buckles & Buttons",
         "url": "https://museuminteractives.colonialwilliamsburg.org/history/museums/clothingexhibit/museum_learn.cfm"
       }
-    ]
+    ],
+    "status": "published"
   },
   {
     "slug": "the-wooden-spoon-through-the-centuries",
@@ -211,6 +213,173 @@
       {
         "title": "Oxford Academic — Domestic Wooden Artefacts: In Britain and Ireland from Neolithic to Viking Times",
         "url": "https://academic.oup.com/liverpool-scholarship-online/book/43475/chapter-abstract/363338205"
+      }
+    ],
+    "status": "published"
+  },
+  {
+    "slug": "the-envelope-and-the-machines-that-folded-it",
+    "title": "The Envelope and the Machines That Folded It",
+    "description": "A history of the folded paper object that became ordinary only after postage rules, postal habits and machinery made it practical.",
+    "published": "2026-12-20",
+    "publishAt": "2026-12-20T04:30:00Z",
+    "status": "scheduled",
+    "readingTime": "6 minute read",
+    "image": "images/envelopes.svg",
+    "imageAlt": "A sepia illustration of an unfolded paper envelope and a folded letter",
+    "sections": [
+      {
+        "heading": "A letter did not always need an envelope",
+        "paragraphs": [
+          "A modern letter usually arrives inside an envelope, so it is easy to imagine that the envelope has always been an essential part of sending written messages. For a long time, however, the letter itself could do much of the work. A sheet of paper could be folded so that its blank outer surface became the address area. The folded edges could be secured with wax or an adhesive wafer. The result was a letter that protected its own contents without requiring a separate paper wrapper.",
+          "The National Postal Museum notes that, in earlier postal systems, the number of sheets in a letter could affect the charge. An envelope might count as an additional sheet and therefore add to the cost. In that setting, using a separate wrapper was not automatically convenient. The envelope was a practical object, but its usefulness depended on the rules of the postal system around it."
+        ]
+      },
+      {
+        "heading": "Postage reform changed the calculation",
+        "paragraphs": [
+          "In Britain, postal reform in 1840 helped change the economics of correspondence. The introduction of prepaid postage, including the Penny Black stamp and prepaid postal stationery, meant that payment could be made by the sender rather than collected from the recipient. The National Postal Museum's account of Mulready stationery explains that before 1840 envelopes were rarely used in Britain partly because postage had been charged by the number of sheets, and an envelope counted as another sheet.",
+          "Prepayment made the envelope and the folded lettersheet more practical parts of a standard postal transaction. The new system did not instantly make every letter look like a modern business envelope. The Post Office offered illustrated prepaid lettersheets and envelopes, and these early designs were part of an experiment in making the payment and sending of mail easier to understand. Some forms were more popular than others, and postal stationery changed as officials and users responded."
+        ]
+      },
+      {
+        "heading": "The envelope was still made by hand",
+        "paragraphs": [
+          "Before machines took over much of the work, envelopes were labour-intensive products. The National Postal Museum describes American stationery clerks using tin patterns to mark out the shape, then cutting stacks of paper with a knife. The sheets were folded by hand, the side flaps were secured, and the closing flap was left for the purchaser to seal. Making a pile of envelopes was a repetitive craft task rather than a single quick movement.",
+          "The cost and effort mattered because envelopes were not simply decorative paper. They had to be cut to a repeatable shape, folded accurately, and prepared so that they would hold a letter without opening during handling. A small error in the blank or fold could make the finished envelope awkward to use. Before widespread mechanisation, the envelope was therefore tied to the skill and time available in a stationery shop."
+        ]
+      },
+      {
+        "heading": "A machine for a very ordinary fold",
+        "paragraphs": [
+          "Inventors began trying to mechanise the process as postal demand grew. The UK National Archives records a design by Warren De La Rue in 1845 and a patent that year for an envelope-folding machine developed with Edwin Hill. The machine was intended to cut or shape paper blanks and fold the flaps. A separate registered design from 1849 shows a small improvement to the envelope itself: a perforated line intended to make the flap easier to open without reaching for a knife.",
+          "The American story has its own sequence. The Smithsonian's National Postal Museum records that Jesse K. Park and Cornelius S. Watson patented an envelope-folding machine in 1849, although the model was never used commercially. Russell L. Hawes received a US patent in 1853 for a machine that the museum describes as the first commercially successful American envelope-producing machine. It used a self-feeding device to pick up blanks automatically and could produce thousands of envelopes in a day.",
+          "These accounts are not contradictory. A patent for a machine, a machine that actually enters commercial production, and a machine that becomes widely adopted are different milestones. The envelope did not move from hand-folding to mass production in one clean step. Several inventors worked on separate parts of the problem, and some patented designs remained demonstrations rather than working industrial equipment."
+        ]
+      },
+      {
+        "heading": "The machine helped make the envelope ordinary",
+        "paragraphs": [
+          "Once envelopes could be made in larger quantities, they became easier for businesses and individuals to use routinely. The National Postal Museum describes how lower postal rates in the United States during the mid-nineteenth century encouraged more people to send mail and helped create an envelope-manufacturing industry. The envelope became part of the larger infrastructure of commerce: invoices, notices, personal letters, printed circulars and documents could be sent in a standard paper covering.",
+          "The machines were not simply faster scissors. They had to feed paper, cut blanks, crease folds, apply adhesive and arrange the flaps. Later designs added more operations, including drying gum and handling different formats. A museum patent model from 1853 preserves the appearance of one early machine, a useful reminder that the mass-produced envelope was once an engineering problem involving gears, pressure, paper and glue."
+        ]
+      },
+      {
+        "heading": "A wrapper with a job beyond wrapping",
+        "paragraphs": [
+          "An envelope carries information on its outside as well as protecting what is inside. It identifies a destination, may identify a sender, and can display postage or a postal marking. It also gives a letter a boundary: the message is not immediately visible to everyone handling it. The National Postal Museum notes that modern envelopes continue to provide privacy and security, while printed details can tell a receiver something about the contents and the sender.",
+          "The form has changed very little at first glance. There is still a sheet cut into a shape, folded around a message, and closed with a flap. Yet the ordinary envelope is the result of postal reform, commercial stationery, patent experiments and manufacturing machinery. Its history is not especially dramatic. It is mostly a sequence of people trying to make a small piece of paper cheaper, faster and more reliable to fold."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "National Postal Museum — Mulready Stationery",
+        "url": "https://postalmuseum.si.edu/exhibition/the-queen%E2%80%99s-own-postal-reforms-that-transformed-the-mail/mulready-stationery"
+      },
+      {
+        "title": "National Postal Museum — Envelope Making Machines",
+        "url": "https://postalmuseum.si.edu/exhibition/about-postal-operations-customers-commerce/envelope-making-machines"
+      },
+      {
+        "title": "National Postal Museum — Envelope Manufacturers",
+        "url": "https://postalmuseum.si.edu/exhibition/america%E2%80%99s-mailing-industry-industry-segments/envelope-manufacturers"
+      },
+      {
+        "title": "National Postal Museum — Patent Model of an Envelope Folder, Gummer, and Embosser",
+        "url": "https://postalmuseum.si.edu/object/npm_0.261620.2"
+      },
+      {
+        "title": "National Postal Museum — Patent Model of an Envelope-Folding Machine",
+        "url": "https://postalmuseum.si.edu/object/npm_0.261620.1"
+      },
+      {
+        "title": "UK National Archives — Victorian Envelopes",
+        "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/victorians/victorian-envelopes/"
+      }
+    ]
+  },
+  {
+    "slug": "the-umbrella-as-a-fashionable-everyday-object",
+    "title": "The Umbrella Was Once a Rather Serious Fashion Accessory",
+    "description": "A slow look at umbrellas and parasols as objects of fashion, craft and status in eighteenth- and nineteenth-century life.",
+    "published": "2026-12-27",
+    "publishAt": "2026-12-27T04:30:00Z",
+    "status": "scheduled",
+    "readingTime": "6 minute read",
+    "image": "images/umbrella.svg",
+    "imageAlt": "A sepia illustration of a folded umbrella and a small open parasol",
+    "sections": [
+      {
+        "heading": "Two related objects, two slightly different jobs",
+        "paragraphs": [
+          "An umbrella and a parasol are easy to treat as the same object with different names. Their uses overlap, but the distinction is helpful. An umbrella is generally associated with protection from rain, while a parasol is intended to shade its user from the sun. Historical examples do not always fit neatly into one category, and some objects could serve both purposes depending on their materials and construction.",
+          "The Metropolitan Museum of Art describes umbrellas and parasols as established fashion accessories in the eighteenth century. That statement gives us a useful starting point for a history of the object in European and American dress. It does not mean that people everywhere began using them at the same time, or that the museum's surviving examples represent every kind of umbrella. It does show that by the eighteenth century the objects had become important enough to appear as part of fashionable clothing and accessory collections."
+        ]
+      },
+      {
+        "heading": "The surviving objects are not a complete record",
+        "paragraphs": [
+          "A museum collection can make the umbrella look like a more luxurious object than it was for every person who used one. Surviving examples are often made from materials that were worth preserving, or they survive because their construction happened to withstand age and use. The Met notes that the stresses placed on umbrella materials, combined with deterioration over time, mean that relatively few early examples have survived.",
+          "This is a familiar problem in the history of everyday objects. The things most commonly used are not necessarily the things most likely to reach a museum. A fragile canopy might be replaced, a broken rib discarded, and a worn handle reused or thrown away. A carefully preserved umbrella can tell us a great deal about one object's materials and design, but it cannot by itself tell us how many ordinary umbrellas existed or how they were used by every social group."
+        ]
+      },
+      {
+        "heading": "A parasol made from a surprising set of materials",
+        "paragraphs": [
+          "One object in the Met's collection is an American parasol dated to around 1790. Its recorded materials include silk, metal, wood, baleen and ivory. The museum notes that its ribs were made from whalebone rather than metal, and that the handmade bone or ivory ribs vary in shape. Baleen, often called whalebone in historical descriptions, was used as a flexible material in other objects as well, including corsets.",
+          "A different early eighteenth-century Italian umbrella in the same museum collection is recorded as being made from silk, cotton, metal and wood. These catalogues do not provide a universal recipe for an umbrella. They show that makers combined a canopy material with a supporting structure and a handle, choosing materials that could provide flexibility, strength and a particular appearance. The construction was practical, but the finished object could also be luxurious."
+        ]
+      },
+      {
+        "heading": "Carriage parasols and the Victorian outdoor wardrobe",
+        "paragraphs": [
+          "In the nineteenth century, parasols became associated with particular forms of outdoor dress. The Met's record for an 1860–65 American carriage parasol says that carriage parasols were popularised by Queen Victoria in the 1840s and remained popular through the century. They were large accessories carried in open carriages, where they could shade the face from the sun. The object was both useful and decorative.",
+          "The phrase 'outdoor wardrobe' is useful here because the parasol was not chosen only according to the weather. It was part of the visible arrangement of clothing, hat, gloves, fabric and other accessories. The parasol's scale, handle and canopy could contribute to the appearance of the person carrying it. Museum descriptions show examples made with silk, tortoiseshell, metal and wood, materials that place the object somewhere between a practical sunshade and a crafted fashion item."
+        ]
+      },
+      {
+        "heading": "Handles became part of the display",
+        "paragraphs": [
+          "The handle offered a particularly convenient surface for decoration. The Met's record for an American umbrella dated 1888 notes that animal-head handles and other distinctive features were especially favoured during the 1880s and 1890s. The fabric of the canopy could also be selected for its visual effect. In this period, novelty was part of the market: makers had to offer new styles to customers who wanted accessories that looked different from those already being carried.",
+          "An umbrella handle could be shaped, polished and decorated in ways that made it noticeable even when the canopy was closed. It was a small design decision with a practical function, because the handle had to be comfortable to hold, but it could also become a piece of visible ornament. The Met's surviving objects include handles made from or decorated with different materials, showing how much variety could be built into an item that was still expected to open and close."
+        ]
+      },
+      {
+        "heading": "An object that kept changing while doing the same job",
+        "paragraphs": [
+          "By the early twentieth century, the umbrella was still being treated as a fashion accessory as well as a piece of equipment. The Met holds an American umbrella made between 1900 and 1915 by the manufacturer Paragon, designed by Martin. Its record describes a slender form, a finely finished wooden handle and metal fittings that appear to be gold. The object demonstrates how quality and craftsmanship could turn an ordinary weather accessory into a marker of taste and expense.",
+          "The umbrella's basic task did not change much. A canopy still had to open above a person and keep rain or sunlight away. What changed were the materials, mechanisms, proportions and social meanings attached to carrying it. Some examples were sturdy and restrained; others were decorative and deliberately conspicuous. A familiar object can contain a surprisingly elaborate history when it is examined as something people made, repaired, wore and displayed."
+        ]
+      },
+      {
+        "heading": "The quiet work of an everyday accessory",
+        "paragraphs": [
+          "The modern umbrella is usually judged by whether it opens, closes and survives the next gust of wind. Earlier examples had to meet similar practical requirements, even when their materials and decoration were more elaborate. A broken rib, a torn canopy or a loose handle could make an expensive object inconvenient. The fact that some museum examples survive with much of their original construction intact is part of what makes them unusual.",
+          "The umbrella therefore occupies an ordinary place in daily life and an unusually rich place in the history of dress. Its story includes material experiments, fashionable display, changing outdoor habits and the work of manufacturers who had to make a folding object reliable. It is not necessary to imagine a single inventor or a single moment of invention to appreciate that history. The umbrella became familiar through use, adaptation and the gradual normalisation of carrying a little roof around."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art — Umbrella, American, ca. 1825",
+        "url": "https://www.metmuseum.org/art/collection/search/157159"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — Parasol, American, ca. 1790",
+        "url": "https://www.metmuseum.org/art/collection/search/157424"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — Parasol, Fortis, 1860–65",
+        "url": "https://www.metmuseum.org/art/collection/search/157278"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — Umbrella, American, 1888",
+        "url": "https://www.metmuseum.org/art/collection/search/158043"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — Umbrella, Martin / Paragon, 1900–1915",
+        "url": "https://www.metmuseum.org/art/collection/search/157224"
       }
     ]
   }
