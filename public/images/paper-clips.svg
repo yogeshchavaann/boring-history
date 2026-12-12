@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">A few old-fashioned wire paper clips</title>
+<desc id="desc">A sepia line illustration of simple bent-wire paper clips resting on aged paper.</desc>
+<defs>
+  <pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#8b6b45" opacity=".15"/><circle cx="10" cy="9" r=".5" fill="#8b6b45" opacity=".1"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc7a3"/>
+<rect width="760" height="340" fill="url(#grain)"/>
+<rect x="19" y="18" width="722" height="304" fill="none" stroke="#74583a" stroke-width="1.4" opacity=".55"/>
+<g fill="none" stroke="#57432f" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M294 91c-39-22-78 5-78 55v79c0 41 57 55 78 17l51-92c16-29 58-15 58 17 0 10-3 18-8 27l-55 94" stroke-width="6"/>
+  <path d="M294 91c-30-17-63 8-63 52v79c0 27 35 40 51 13l52-92c23-41 79-22 79 23 0 14-5 26-12 38l-47 81" stroke-width="2.3" opacity=".75"/>
+  <path d="M435 73c-31-18-65 4-65 45v102c0 27 37 38 52 13l68-118c17-30 58-15 58 17 0 10-3 18-8 26l-57 101" stroke-width="5"/>
+  <path d="M435 73c-26-14-53 6-53 43v103c0 16 21 24 31 8l69-119c24-42 79-22 79 24 0 12-4 23-11 34l-49 86" stroke-width="1.8" opacity=".7"/>
+  <path d="M139 143c-21-12-42 3-42 29v72c0 19 26 27 37 9l47-82c13-22 43-11 43 13" stroke-width="4" opacity=".55"/>
+</g>
+<g fill="#705637" font-family="Georgia,serif" text-anchor="middle" opacity=".7">
+  <text x="380" y="295" font-size="13" letter-spacing="4">A SMALL INVENTION FOR KEEPING THINGS TOGETHER</text>
+</g>
+</svg>
