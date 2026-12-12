@@ -29,7 +29,7 @@ jobs:
       - name: Build static website
         run: node scripts/build.mjs
         env:
-          SITE_URL: https://yogeshchavaann.github.io/boring-history
+          SITE_URL: https://yogeshchavaann.github.io
           BASE_PATH: /boring-history
 
       - name: Upload Pages artifact
