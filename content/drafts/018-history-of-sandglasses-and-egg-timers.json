@@ -1,0 +1,65 @@
+{
+  "slug": "history-of-sandglasses-and-egg-timers",
+  "title": "The Quiet Persistence of the Sandglass After Mechanical Clocks",
+  "description": "Why mariners, preachers, telephone operators, and cooks continued relying on sealed bulbs of flowing sand long after pendulum clocks were invented.",
+  "category": "Everyday objects and social routines",
+  "readingTime": "4 minute read",
+  "imageAlt": "Eighteenth-century wooden-framed marine sandglass with two blown-glass bulbs joined by bound cord",
+  "illustrationBrief": "A clean scientific engraving of an eighteenth-century turned oak marine half-hour sandglass showing two blown-glass bulbs joined at the waist with waxed linen cord, alongside a pocket-sized twenty-eight-second ship's log glass.",
+  "sections": [
+    {
+      "heading": "A Timekeeper Born Alongside the Mechanical Clock",
+      "paragraphs": [
+        "Popular assumptions often place the hourglass in deep antiquity alongside sundials and water clocks, yet solid historical evidence for the sealed sandglass appears surprisingly late —in fourteenth-century Europe, at almost the exact same moment as the earliest weight-driven mechanical tower clocks. One of the earliest securely dated depictions of a sandglass appears in Ambrogio Lorenzetti's fresco Allegory of Good Government, painted in Siena between 1338 and 1339, where the figure of Temperance holds a glass timer. Unlike mechanical clocks, which remained expensive, bulky, and prone to losing fifteen or thirty minutes a day for the next three centuries, a sandglass was inexpensive, portable, immune to freezing water, and completely unaffected by the rolling and pitching of a wooden ship at sea."
+      ]
+    },
+    {
+      "heading": "Blown Glass Bulbs and Calcined Eggshell",
+      "paragraphs": [
+        "Constructing an accurate sandglass required careful glassblowing and dry-powder preparation rather than ordinary beach sand. Until the nineteenth century, European glassmakers blew two separate pear-shaped bulbs of clear soda-lime or lead glass, flattened their narrow necks, and bound them together around a pierced brass or leather diaphragm using waxed linen thread and sealing wax—a join clearly visible on surviving seventeenth-and eighteenth-century marine glasses in Royal Museums Greenwich.",
+        "Ordinary coastal sand was rarely used because sharp quartz grains eroded the narrow glass throat and clumped together in damp weather. Instead, instrument makers filled sandglasses with finely sifted marble dust, powdered tin or lead oxide, or roasted and pulverized eggshell, which flowed at a remarkably steady rate regardless of how much material remained in the upper bulb.",
+        "In the nineteenth century, advances in glassblowing enabled artisans to form a sandglass from a single continuous piece of glass drawn down into a narrow waist, eliminating the waxed cloth joint that had previously allowed damp air to seep into the chamber. These seamless single-piece glasses proved far more reliable in humid shipboard cabins and steamy domestic kitchens alike."
+      ]
+    },
+    {
+      "heading": "Ship's Watches and the Twenty-Eight-Second Log Glass",
+      "paragraphs": [
+        "At sea, sandglasses governed both daily discipline and navigation from the fifteenth century through the early nineteenth century. Every ship carried a half-hour watch glass kept near the helm; each time the sand ran out, the ship's boy inverted the frame and struck the ship's bell—one ring for the first half hour, up to eight bells marking the end of a four-hour watch. Navigators also relied on tiny pocket-sized sandglasses calibrated to twenty-eight or fourteen seconds to measure a vessel's speed. By tossing a triangular wooden chipboard attached to a knotted line over the stern and counting how many knots slipped through a sailor's fingers before the twenty-eight-second glass emptied, officers calculated their speed in nautical miles per hour—giving maritime navigation the unit still known today as the knot. Navigators kept sandglasses in dry, warm cabins near the binnacle compass because humidity could alter the running time of a glass by several seconds. Before long ocean voyages, ship masters routinely checked their half-hour watch glasses against a calibrated pendular regulator or noon solar altitude, adjusting for slight seasonal drift in the powder flow."
+      ]
+    },
+    {
+      "heading": "Pulpit Glasses and Telephone Switchboards",
+      "paragraphs": [
+        "On land, sandglasses regulated public speech and commercial charges. During the sixteenth and seventeenth centuries, Protestant churches across Britain, New England, and northern Europe mounted one-hour sandglasses in wrought-iron brackets beside the pulpit so preachers could gauge the length of their sermons—though zealous ministers were occasionally recorded turning the glass over for a second hour.",
+        "Centuries later, in the early twentieth century, telephone exchanges placed small three-minute sandglasses on switchboard consoles so operators could time long-distance trunk calls and warn subscribers before charging for an additional three-minute interval. In legal and civic life, sandglasses also prevented disputes over allotted speaking time during town meetings, academic disputations, and auction sales. In seventeenth-and eighteenth-century British property auctions, an auctioneer occasionally set a small one-minute sandglass beside the lectern, declaring the lot sold to the highest bidder the instant the last grains fell through the neck."
+      ]
+    },
+    {
+      "heading": "The Kitchen Egg Timer",
+      "paragraphs": [
+        "Even after marine chronometers, quartz wristwatches, and digital displays made sandglasses obsolete for navigation and commerce, one miniature survivor kept its place on kitchen windowsills: the three-or four-minute egg timer. Cheap, silent, and requiring neither winding nor batteries, the tiny wooden-or plastic-framed sandglass remains one of the few medieval measuring instruments still performing its exact original household task."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Royal Museums Greenwich — Marine Sandglasses and Twenty-Eight-Second Log Glasses Collection",
+      "url": "https://www.rmg.co.uk/"
+    },
+    {
+      "title": "Science Museum Group Collection — Historic Sandglasses and Early Timekeeping Instruments",
+      "url": "https://collection.sciencemuseumgroup.org.uk/"
+    },
+    {
+      "title": "The British Museum — Early Modern European Sandglasses and Horological Collections",
+      "url": "https://www.britishmuseum.org/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 18,
+  "sourceDocument": "Batch 2 (11 to 30 articles).pdf",
+  "editorialReviewNotes": []
+}

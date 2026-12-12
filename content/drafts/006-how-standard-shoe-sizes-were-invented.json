@@ -1,0 +1,65 @@
+{
+  "slug": "how-standard-shoe-sizes-were-invented",
+  "title": "How Standard Shoe Sizes Were Invented",
+  "description": "From medieval English barleycorns to Charles Brannock’s 1927 metal foot measurer, how shoemakers turned human feet into numbered sizing scales.",
+  "category": "Everyday objects and routines",
+  "readingTime": "5 minute read",
+  "imageAlt": "Sepia illustration of how standard shoe sizes were invented",
+  "illustrationBrief": "Overhead patent-style line illustration of a stamped metal foot-measuring device showing heel cup, sliding arch pointer, width bar, and three barley grains aligned beside a wooden shoemaker’s last.",
+  "sections": [
+    {
+      "heading": "Before Numbers: Bespoke Lasts and Straight Shoes",
+      "paragraphs": [
+        "For most of recorded history, footwear had no numerical sizes at all. Before factory shoemaking emerged in the nineteenth century, a local cordwainer measured a customer’s feet directly using a strip of paper, parchment, or notched wooden stick, marking the length and the circumference across the ball of the foot. The shoemaker then selected or carved a wooden form called a last to match those marks and stitched the upper leather around it.",
+        "Even when shoes were made in rough ready-made batches for soldiers, sailors, or rural markets, they were typically built on symmetrical “straight” lasts—meaning there was no distinct left or right shoe until the wearer broke them in—and sorted only into broad descriptions such as small, medium, or large."
+      ]
+    },
+    {
+      "heading": "Edward II and the Barleycorn Unit",
+      "paragraphs": [
+        "The curious incremental unit behind modern British and American shoe sizes—one-third of an inch per whole size—traces its lineage to medieval English linear measurement. According to traditional metrology records attributed to the reign of King Edward II around 1324, three dry, round barleycorns taken from the middle of the ear and laid end to end defined one English inch. While historical scholars note that the fourteenth-century statute concerned general weights and measures rather than footwear specifically, English shoemakers later adopted the barleycorn as a convenient small subdivision for grading wooden lasts. In the traditional English sizing scale formalized in the seventeenth and eighteenth centuries, children’s sizes began at zero for a last measuring four inches (twelve barleycorns) and climbed upward by one barleycorn per size up to size thirteen. Adult sizes then restarted at size one— measuring eight and two-thirds inches—and increased by one-third of an inch for each whole size, with half sizes representing one-sixth of an inch."
+      ]
+    },
+    {
+      "heading": "Industrial Factories and Competing Sizing Systems",
+      "paragraphs": [
+        "When mechanized shoe-sewing machines and standardized factory production transformed the footwear industry in the 1860s and 1870s, manufacturers needed uniform sizing charts so retailers could order stock by number rather than custom measurements. In 1880, American footwear trade figure Edwin B. Simpson proposed a systematic scale incorporating half sizes and standardized width letters ranging from narrow A to wide E, laid out on a wooden measuring rule known as the Ritz Stick.",
+        "Yet global standardization proved impossible. American manufacturers shifted their starting point slightly compared to British makers, resulting in US men’s sizes running roughly one full number higher than UK sizes for the exact same foot length, while US women’s sizes were offset by another one and a half numbers. Meanwhile, continental European shoemakers adopted the Paris point— equal to two-thirds of a centimetre, or about 6.67 millimetres—producing familiar numbers such as 38, 41, and 44."
+      ]
+    },
+    {
+      "heading": "Charles Brannock’s 1927 Measuring Device",
+      "paragraphs": [
+        "Even with numbered lasts, retail shoe fitting remained notoriously unreliable because two people with identical heel-to-toe foot length often had very different arch lengths. If the widest part of a shoe did not align with the bending ball joint of the wearer’s foot, the shoe creased painfully across the toes.",
+        "In 1925, Charles F. Brannock, the son of a shoe store owner in Syracuse, New York, set out to solve this anatomical mismatch using an Erector set to prototype a mechanical foot gauge. He filed a patent for an improved version and received United States Patent 1,629,980 on May 24, 1927. Crafted from durable stamped aluminium and steel, the Brannock Device measured three separate dimensions simultaneously: overall heel-to-toe length, heel-to-ball arch length via a sliding pointer, and foot width across the metatarsal heads. By comparing both length readings, a clerk could select the larger number so the shoe flexed at the proper anatomical joint."
+      ]
+    },
+    {
+      "heading": "Mondopoint and Modern Variations",
+      "paragraphs": [
+        "In the 1970s, the International Organization for Standardization introduced Mondopoint, a metric system based directly on the mean length and width of the foot in millimetres rather than the wooden last. While Mondopoint was adopted by military quartermasters, ski-boot manufacturers, and several East Asian markets, everyday retail footwear in Britain, North America, and Europe remained stubbornly loyal to nineteenth-century barleycorns and Paris points. As a result, nearly a century after its patent, the clanking metal Brannock Device still sits on the floor of shoe shops worldwide, quietly translating human anatomy into a fourteenth-century grain measurement."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "United States Patent and Trademark Office — Charles F. Brannock, Foot-Measuring Instrument, U.S. Patent 1,629,980 (May 24, 1927)",
+      "url": "https://patents.google.com/patent/US1629980A/en"
+    },
+    {
+      "title": "Smithsonian National Museum of American History — Historical Shoemaking Lasts and Footwear Sizing Instruments",
+      "url": "https://americanhistory.si.edu/"
+    },
+    {
+      "title": "UK Legislation and Historical Weights and Measures Records — Traditional Imperial Linear Subdivisions",
+      "url": "https://www.legislation.gov.uk/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 6,
+  "sourceDocument": "Boring History — Batch 1 (Installment 1, Articles 001–010).pdf",
+  "editorialReviewNotes": []
+}

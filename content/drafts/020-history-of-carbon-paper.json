@@ -1,0 +1,67 @@
+{
+  "slug": "history-of-carbon-paper",
+  "title": "How Carbon Paper Duplicated Business Letters Before Photocopiers",
+  "description": "From Ralph Wedgwood's 1806 stylographic manifold writer to twentieth-century typing pools, the messy history of pigment-coated tissue sheets.",
+  "category": "Everyday objects and social routines",
+  "readingTime": "4 minute read",
+  "imageAlt": "Early twentieth-century typewriter carriage loaded with white bond paper interleaved with dark carbon paper",
+  "illustrationBrief": "A detailed office-history engraving of an early twentieth-century mechanical typewriter carriage holding an interleaved pack of crisp letterhead paper, dark wax-coated carbon tissue, and translucent onionskin copy paper.",
+  "sections": [
+    {
+      "heading": "The Slow Labour of Copying Letters by Hand",
+      "paragraphs": [
+        "Before electrostatic photocopiers entered offices in the 1960s, keeping an accurate file copy of outgoing business correspondence was one of the most tedious chores in commercial administration. Throughout the eighteenth century, counting houses employed junior clerks specifically to transcribe every outgoing letter by hand into bound letter-books before sealing the original for the post. Even after James Watt patented his roller copying press in 1780— which transferred damp ink from an original letter onto thin translucent tissue paper—the process required special copying ink, moistened blotters, and a heavy screw press.",
+        "What clerks, travellers, and journalists wanted was a dry method of producing an original and a duplicate simultaneously with a single stroke of the hand."
+      ]
+    },
+    {
+      "heading": "Ralph Wedgwood and the 1806 Stylographic Writer",
+      "paragraphs": [
+        "In 1806, English inventor Ralph Wedgwood—a cousin of the famous potter Josiah Wedgwood—received a British patent for an apparatus he called the 'Stylographic Writer.’ Wedgwood soaked thin paper in printer's ink, dried it between sheets of blotting paper until it no longer rubbed off on clean fingers, and placed it between a sheet of thin oiled tissue and a sheet of ordinary writing paper. Writing on the top sheet with a blunt metal or agate stylus transferred the ink downward onto both sheets at once.",
+        "Around the same years in Italy, inventor Pellegrino Turri independently prepared a similar blackened transfer paper to supply ink for an early mechanical typing machine he built for Countess Carolina Fantoni da Fivizzano. Portable 'manifold writers’ fitted with ink-impregnated sheets quickly became popular among military officers, commercial travellers, and newspaper reporters writing dispatches in the field.",
+        "Early manifold writers sold by London stationers came bound as compact leather-covered pocket books containing interleaved sheets of oiled tissue, black transfer paper, and a hard agate-tipped stylus. Commercial travellers used them to write out wholesale orders in duplicate on railway trains, leaving one copy with the shopkeeper and mailing the second back to the warehouse."
+      ]
+    },
+    {
+      "heading": "Typewriters and Wax-Coated Lampblack Sheets",
+      "paragraphs": [
+        "Early ink-soaked manifold paper remained greasy and smudge-prone until the arrival of commercial typewriters in the late 1860s and 1870s. American inventor Lebbeus H. Rogers, who had watched Associated Press telegraph reporters using inked transfer sheets during the American Civil War, recognized that the sharp, uniform blow of a typewriter's metal typebars could drive pigment cleanly through multiple layers of paper.",
+        "Beginning around 1868 in New York, Rogers and rival stationery manufacturers perfected a cleaner formula: coating thin, tough rag tissue on one side with a mixture of carnauba or paraffin wax and finely divided carbon lampblack (or Prussian blue and aniline dyes). When the wax-pigment mixture cooled, it formed a dry, glossy film that transferred only under the concentrated pressure of a pen nib or typewriter key.",
+        "Stationery manufacturers soon offered carbon paper in specialized weights and colours tailored to different office machines. Lightweight tissue coated with hard wax enabled typists to make eight or ten legible copies at once on heavy billing typewriters, whereas heavier, softer-coated sheets were sold for pencil manifold books used by railway freight clerks and warehouse checkers."
+      ]
+    },
+    {
+      "heading": "Typing Pools, Onionskin Paper, and CC",
+      "paragraphs": [
+        "By the early twentieth century, carbon paper had transformed routine office work. Typists assembled multi-layered 'packs' alternating sheets of crisp letterhead bond, dark carbon paper, and ultra-thin translucent 'onionskin' copy paper—capable of yielding four to six legible copies in a single pass through the typewriter platen. Mistakes required painstaking erasure with abrasive rubber ink erasers and protective cardboard shields slipped between every layer. This everyday secretarial habit bequeathed permanent vocabulary to digital communication: typing 'cc:' at the bottom of a business letter stood literally for ‘carbon copy,’ indicating who received a duplicate sheet, while 'bcc:' denoted a 'blind carbon copy' added after the top sheet was removed."
+      ]
+    },
+    {
+      "heading": "Carbonless Forms and Photocopying",
+      "paragraphs": [
+        "In 1954, chemists at the National Cash Register Company introduced microencapsulated carbonless copy paper (NCR paper), replacing loose smudge-prone carbon sheets in multi-part invoices and receipts, while Haloid Xerox's 1959 plain-paper photocopier soon rendered manual typing-pool duplicates obsolete. Today, carbon paper survives largely in artists' studios for tracing designs and in niche receipt books—a quiet relic of an era when every copy left a faint blue smudge on the typist's fingertips."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Smithsonian National Museum of American History — Early Typewriters, Manifold Writers, and Office Copying Collections",
+      "url": "https://americanhistory.si.edu/"
+    },
+    {
+      "title": "Science Museum Group Collection — Nineteenth-Century Office Copying Apparatus and Ralph Wedgwood Records",
+      "url": "https://collection.sciencemuseumgroup.org.uk/"
+    },
+    {
+      "title": "Library of Congress — Historic Business Administration and Typewriting Manuals",
+      "url": "https://www.loc.gov/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 20,
+  "sourceDocument": "Batch 2 (11 to 30 articles).pdf",
+  "editorialReviewNotes": []
+}

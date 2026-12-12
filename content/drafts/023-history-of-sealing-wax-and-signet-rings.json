@@ -1,0 +1,67 @@
+{
+  "slug": "history-of-sealing-wax-and-signet-rings",
+  "title": "Sealing Wax, Wafers, and Folded Letters Before Gummed Envelopes",
+  "description": "How shellac, turpentine, and vermilion protected private correspondence before Rowland Hill's Penny Post and adhesive envelopes.",
+  "category": "Everyday objects and social routines",
+  "readingTime": "4 minute read",
+  "imageAlt": "Stick of red sealing wax beside an engraved brass fob seal and a folded letter sheet",
+  "illustrationBrief": "A detailed Georgian stationery engraving showing a letter-locked folded sheet of laid paper stamped with a red wax crest, alongside an ivory-handled brass matrix seal, a stick of vermilion sealing wax, and a small spirit lamp.",
+  "sections": [
+    {
+      "heading": "Why Early Letters Needed No Envelopes",
+      "paragraphs": [
+        "Before the mid-nineteenth century, sending a letter enclosed inside a separate paper envelope was a costly luxury. In Britain, France, and the early United States, postal rates were calculated by the number of individual sheets of paper rather than by weight alone; adding a separate wrapper doubled the postage fee on even a brief message. Instead, correspondents wrote on one side of a single large folio sheet, folded the blank margins inward into a neat rectangular packet, wrote the recipient's address on the outer panel, and fastened the overlapping paper flaps with melted sealing wax. A crisp wax seal served two practical purposes at once: it held the folded packet shut inside bouncing mailbags and proved to the recipient that no postmaster, courier, or curious servant had pried the letter open along the road."
+      ]
+    },
+    {
+      "heading": "From Beeswax to East Indian Shellac",
+      "paragraphs": [
+        "Medieval European chanceries sealed royal charters and parchment deeds using warm beeswax hardened with pine rosin and coloured green with verdigris or red with cinnabar. While beeswax sufficed for large pendant seals hung on silk cords, it remained slightly soft in warm weather and tore easily when applied to thin paper letters. In the sixteenth century, Portuguese and Dutch merchants trading with India and Southeast Asia introduced European stationers to lac—the brittle, amber-like resin secreted by the Kerria lacca scale insect on forest trees. Blended with Venice turpentine, chalk or gypsum, and finely ground vermilion pigment, melted shellac produced a hard, glossy 'Spanish wax' that flowed smoothly over a candle flame and snapped cleanly if anyone attempted to tamper with the fold."
+      ]
+    },
+    {
+      "heading": "Fob Seals, Desk Matrices, and Mourning Black",
+      "paragraphs": [
+        "Every literate household kept sticks of sealing wax alongside a brass, steel, or hardstone matrix engraved in reverse with the owner's family crest, monogram, or classical motto. Gentlemen carried miniature carnelian or bloodstone fob seals suspended from their pocket-watch chains, while writing boxes held silver or ivory-handled desk seals and miniature spirit lamps.",
+        "Social etiquette governed wax colours with strict precision. Bright vermilion red was standard for business and general correspondence; black sealing wax was mandatory during periods of family bereavement; white or cream wax was reserved for wedding invitations; and soft pastel shades were favoured for social notes.",
+        "Because melting a stick of sealing wax directly over a tallow candle flame often coated the red resin with ugly black soot, fastidious letter-writers used small brass or silver spirit lamps burning clean alcohol, or warmed the stick gently beside the flame while turning it steadily between thumb and forefinger before dropping a coin-sized pool onto the folded paper. Before the wax cooled hard, the writer breathed lightly onto the engraved seal face so the warm resin would not stick to the metal, then pressed firmly downward to leave a sharp bas-relief impression."
+      ]
+    },
+    {
+      "heading": "Flour Wafers for Hasty Office Mail",
+      "paragraphs": [
+        "For routine commercial invoices and clerks’ dispatches where lighting a candle for every letter proved too slow, nineteenth-century stationers sold thin, coin-sized discs called wafers. Stamped out of unleavened wheat flour paste, gum arabic, and water—often coloured bright red or blue—a wafer needed only to be moistened on the tongue and slipped beneath the letter flap before pressing firmly with a cross-hatched wafer stamp.",
+        "In commercial shipping offices and customs houses, wafers were kept in shallow compartmented wooden or papier-maché boxes on every clerk's desk. A skilled shipping clerk could moisten, insert, and stamp forty or fifty bills of lading in a few minutes without risking hot wax drips on stacked ledgers."
+      ]
+    },
+    {
+      "heading": "Rowland Hill and the Gummed Envelope",
+      "paragraphs": [
+        "The centuries-old reign of sealing wax ended swiftly after Britain introduced the Uniform Penny Post in 1840, charging a flat one-penny rate by weight regardless of how many pieces of paper were enclosed. Soon after, inventors Edwin Hill and Warren De La Rue patented automated envelope-folding and gumming machines in 1845, making pre-glued envelopes cheap enough for every household. Sealing wax retreated to legal deeds, diplomatic pouches, and ceremonial invitations—a quiet survivor of the candlelit writing table."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Postal Museum (London) — Letterlocking, Sealing Wax, and the Introduction of Gummed Envelopes",
+      "url": "https://www.postalmuseum.org/"
+    },
+    {
+      "title": "The British Museum — Historic Signet Rings, Fob Seals, and Chancery Matrices",
+      "url": "https://www.britishmuseum.org/"
+    },
+    {
+      "title": "Smithsonian National Postal Museum — Nineteenth-Century Mail Preparation and Postal Rates",
+      "url": "https://postalmuseum.si.edu/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 23,
+  "sourceDocument": "Batch 2 (11 to 30 articles).pdf",
+  "editorialReviewNotes": [
+    "Adjacent to the existing envelope-history story; keep the focus on sealing materials, letterlocking, wafers, and postal economics distinct."
+  ]
+}

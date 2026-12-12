@@ -1,0 +1,65 @@
+{
+  "slug": "how-tally-sticks-recorded-debts-and-taxes",
+  "title": "How Tally Sticks Recorded Debts and Taxes Before Paper Ledgers",
+  "description": "For more than seven centuries, notched and split sticks of hazelwood served as tamper-proof receipts for English royal taxes and local shop debts.",
+  "category": "Everyday objects and routines",
+  "readingTime": "5 minute read",
+  "imageAlt": "Sepia illustration of how tally sticks recorded debts and taxes before paper ledgers",
+  "illustrationBrief": "Archival plate depicting a squared hazelwood Exchequer tally stick separated into its longer stock and shorter foil halves, revealing matching V-shaped notches and Latin ink notations along the flat faces.",
+  "sections": [
+    {
+      "heading": "Accounting Without Paper or Numerals",
+      "paragraphs": [
+        "Before affordable rag paper, double-entry bookkeeping, or widespread literacy simplified financial administration, recording a debt or tax payment posed a practical problem: how could two parties keep an identical, durable receipt that neither could alter later? Across medieval Europe, from royal treasuries down to village bakeries, the standard answer was a seasoned stick of hazel or willow wood notched with a knife and split down the middle. Known in England as a tally stick—from the Latin talea, meaning a cut twig or rod—this simple piece of carpentry served simultaneously as an invoice, a receipt, and a negotiable financial instrument. When the two split halves were placed back together to confirm that the notches and natural wood grain aligned, the transaction was said to “tally,” giving the English language an everyday verb that outlived the wooden sticks themselves."
+      ]
+    },
+    {
+      "heading": "How the English Exchequer Cut a Tally",
+      "paragraphs": [
+        "Nowhere was wooden accounting developed with greater precision than in the English royal Exchequer, which introduced split tallies shortly after the Norman Conquest under King Henry I. Around 1180, royal treasurer Richard FitzNeal described the exact procedure in his administrative manual Dialogus de Scaccario (The Dialogue Concerning the Exchequer). A tally stick was cut from straight hazelwood to the span between a man’s outstretched thumb and forefinger—roughly eight to nine inches long—and squared with a knife into four flat faces.",
+        "The cutter carved notches across the upper edge according to a strict scale of widths: a notch the breadth of a man’s palm signified one thousand pounds; a thumb’s width denoted one hundred pounds; a little finger’s width stood for twenty pounds; a groove the width of a ripe barleycorn represented one pound; smaller cuts indicated shillings; and a narrow knife-slit with no wood removed marked a single penny. A clerk then wrote the payer’s name, county, and date in Latin ink along both flat sides."
+      ]
+    },
+    {
+      "heading": "The Stock and the Foil",
+      "paragraphs": [
+        "Once the notches and inscriptions were complete, the tally cutter made a crosswise cut halfway through the wood a couple of inches from one end and split the stick lengthwise straight through the middle of every notch. This produced two matching halves of unequal length: the longer piece, which retained the solid butt end, was called the “stock” and handed to the sheriff or taxpayer as their official receipt, while the shorter piece, called the “foil,” remained locked in the Exchequer treasury.",
+        "Because no two pieces of hazelwood shared the exact same grain pattern or knife angle, forging an extra notch on one half was virtually impossible; when the sheriff returned at Michaelmas for his annual audit, the two halves had to fit together seamlessly. Surviving fifteenth-century Exchequer stocks preserved in the Science Museum Group Collection in London still display crisp notches and legible medieval ink inscriptions after nearly six hundred years."
+      ]
+    },
+    {
+      "heading": "Bakers’ Tallies and Everyday Shop Credit",
+      "paragraphs": [
+        "While the Exchequer used tallies for royal revenues—and even circulated wooden stocks as transferable government debt notes until the Bank of England grew established in the eighteenth century—ordinary tradespeople used simpler wooden tallies for everyday credit. In French towns and villages, bakers kept notched wooden sticks called tailles in pairs: the baker held one stick and the customer kept the matching stick, cutting a fresh notch across both whenever a loaf of bread was taken on credit. Similar wooden tallies tracked milk deliveries in Alpine valleys, coal tubs hauled underground in eighteenth-century Lancashire collieries, and bushels of hops picked in Kent orchards well into the early twentieth century."
+      ]
+    },
+    {
+      "heading": "Abolition and the Fire of 1834",
+      "paragraphs": [
+        "Parliament passed legislation in 1783 to abolish wooden Exchequer tallies in favour of indented paper receipts, though the transition did not take full effect until the death of the last traditional Exchequer chamberlain in 1826. That left the government with a vast, centuries-old mountain of dry, worm-eaten hazelwood sticks stored in Westminster.",
+        "On October 16, 1834, workmen ordered to dispose of the obsolete tallies fed them into the underfloor coal furnaces beneath the House of Lords. Overheated flues ignited the timber panelling above, sparking a catastrophic fire that burned down most of the medieval Palace of Westminster—an accidental final ledger entry for seven hundred years of wooden bureaucracy."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Science Museum Group Collection — Sixteen Medieval Exchequer Tally Sticks, ca. 1440 (Object 1952-431)",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co60506/medieval-exchequer-tally-sticks"
+    },
+    {
+      "title": "UK Parliament Living Heritage — Destruction by Fire, 1834: The Burning of the Exchequer Tally Sticks",
+      "url": "https://www.parliament.uk/about/living-heritage/building/palace/estatehistory/reformation-1834/destruction-by-fire/"
+    },
+    {
+      "title": "Science Museum Group Collection — Lancashire Coal Miner’s Tally Stick, ca. 1740 (Object Y2002.19/T1899.1)",
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8412879/coal-miners-tally-stick"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 10,
+  "sourceDocument": "Boring History — Batch 1 (Installment 1, Articles 001–010).pdf",
+  "editorialReviewNotes": []
+}

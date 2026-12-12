@@ -1,0 +1,71 @@
+{
+  "slug": "how-butter-was-kept-cool-before-refrigeration",
+  "title": "How Butter Was Kept Cool Before Mechanical Refrigeration",
+  "description": "From stone springhouses and wet earthenware bells to cellar wells, how households prevented butter from turning rancid before electric iceboxes.",
+  "category": "Everyday objects and routines",
+  "readingTime": "5 minute read",
+  "imageAlt": "Sepia illustration of how butter was kept cool before mechanical refrigeration",
+  "illustrationBrief": "Line-art diagram and perspective engraving of an unglazed terracotta butter cooler with its perforated domed lid lifted slightly beside a shallow water-filled saucer on a stone pantry sill.",
+  "sections": [
+    {
+      "heading": "The Fragility of Dairy Fat in Warm Weather",
+      "paragraphs": [
+        "Before mechanical compression refrigerators entered ordinary kitchens in the twentieth century, butter presented a stubborn seasonal problem for households across Europe and North America. Freshly churned butter begins to soften above sixty-five degrees Fahrenheit and melts entirely near ninety degrees, while exposure to warm air and light accelerates the breakdown of milk fats into foul-smelling butyric acid. In an era when winter snow and river ice were expensive commodities reserved largely for wealthy estates, urban fishmongers, or commercial creameries, ordinary families relied on architecture, groundwater, and evaporative physics to keep their butter firm and edible.",
+        "Salting provided the most reliable chemical preservation, particularly for butter packed into wooden firkins for winter storage or maritime voyages. Heavily salted butter, however, had to be soaked and washed in cold water before table use, and households still preferred sweet, lightly salted butter for daily spreading. Keeping that table butter from slumping into an oily puddle required dedicated domestic routines."
+      ]
+    },
+    {
+      "heading": "Springhouses and Cold Water Troughs",
+      "paragraphs": [
+        "On rural farms in Britain, Ireland, and North America, the most effective cooling structure was the springhouse, a small thick-walled building constructed directly over a natural hillside spring. Architectural surveys preserved in the Library of Congress Historic American Buildings Survey document hundreds of eighteenth-and nineteenth-century stone and brick springhouses across Pennsylvania, Virginia, and the Ozarks. Inside these shaded, windowless chambers, cold groundwater emerging from the earth at a steady fifty to fifty-five degrees Fahrenheit was channelled through a shallow stone or masonry trough set into the floor.",
+        "Farm women placed glazed stoneware crocks and wooden tubs of freshly worked butter directly into the flowing water, weighting the lids so the vessels would not float when partially empty. Because the water circulated continuously before exiting through a drainage channel, it carried away heat throughout the hottest weeks of July and August. Even where no surface spring existed, farmers achieved a similar effect by lowering covered tin pails of butter down deep stone-lined wells on ropes, suspending them just above the water surface."
+      ]
+    },
+    {
+      "heading": "Porous Earthenware and Evaporative Coolers",
+      "paragraphs": [
+        "Urban households without access to a flowing spring or deep well turned instead to evaporative cooling, a principle exploited by potters for centuries. During the late eighteenth and nineteenth centuries, British and European potteries manufactured unglazed red earthenware butter coolers consisting of a shallow saucer base and a matching domed or bell-shaped cover. A surviving example in the Museum of English Rural Life at the University of Reading, stamped by patentee John Roberts of Upnor near Rochester, features a ring of small ventilation holes pierced around both the base ridge and the bell lid.",
+        "To operate such a cooler, the cook soaked the porous terracotta dome in cold water for half an hour and filled the grooved saucer with fresh water before setting the butter dish inside. As moisture soaked through the unglazed clay walls and evaporated into the dry kitchen air, it drew latent heat away from the interior chamber, lowering the temperature inside by several degrees. Housemaids were instructed to keep the cooler in a shaded, draughty pantry window and to replenish the saucer water twice a day."
+      ]
+    },
+    {
+      "heading": "Water-Sealed Butter Crocks and Glass Bells",
+      "paragraphs": [
+        "Alongside porous clay coolers, European potters and glassmakers developed water-sealed butter keepers—known in France as beurriers à eau—that protected butter from both warmth and oxygen. In this design, softened butter was packed tightly into an inverted cup-shaped lid, which was then set upside down into a crock containing a couple of inches of cold water. The water formed an airtight barrier around the rim of the cup, sealing out airborne bacteria while keeping the butter submerged in cool liquid.",
+        "For formal dining tables, Irish and English glasshouses produced heavy moulded crystal butter coolers, such as an early nineteenth-century cylindrical glass cooler made by Francis Collins of Dublin preserved in the National Museum of Ireland. These table vessels held crushed ice or cold spring water in an outer jacket or lower reservoir beneath a perforated inner liner, allowing butter pats to remain firm during long multi-course dinners."
+      ]
+    },
+    {
+      "heading": "The Transition to Home Iceboxes",
+      "paragraphs": [
+        "As commercial ice harvesting expanded in the mid-nineteenth century—led by New England ice merchants shipping blocks of pond ice to coastal cities and abroad—insulated wooden iceboxes gradually replaced earthenware coolers in middle-class urban kitchens. Even then, domestic manuals warned against placing uncovered butter next to onions, fish, or cheese inside the icebox, since dairy fat readily absorbed strong odours in enclosed spaces.",
+        "Only with the spread of electric domestic refrigerators after the 1920s did butter dishes migrate permanently onto dedicated covered shelves inside kitchen appliances. Yet the older earthenware butter bell quietly survived as a minor kitchen curiosity, still manufactured today for cooks who prefer their butter spreadable at room temperature without spoiling."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "University of Reading, Museum of English Rural Life — Earthenware Butter Cooler by John Roberts (Object 75/125/1-2)",
+      "url": "https://www.reading.ac.uk/adlib/Details/collect/5587"
+    },
+    {
+      "title": "National Museum of Ireland — Moulded Glass Butter Cooler by Francis Collins, Dublin (Object DC:1914.233)",
+      "url": "https://www.museum.ie/collections/collection/object-3365/"
+    },
+    {
+      "title": "Library of Congress, Historic American Buildings Survey — Dr. John C. Carter’s Office & Springhouse (HABS AR- 45)",
+      "url": "https://www.loc.gov/item/ar0122/"
+    },
+    {
+      "title": "Colonial Williamsburg Digital Library — Probate Inventory of William Moody (February 17, 1800)",
+      "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=Probates\\PB01317.xml"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 2,
+  "sourceDocument": "Boring History — Batch 1 (Installment 1, Articles 001–010).pdf",
+  "editorialReviewNotes": []
+}

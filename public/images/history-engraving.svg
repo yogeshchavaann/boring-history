@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">A general study of an old-fashioned desk and everyday historical objects</title>
+<desc id="desc">A quiet sepia engraving of papers, a quill, an inkwell, and a wooden desk, framed like an archival plate.</desc>
+<defs>
+<pattern id="paper-grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".16"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".10"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#paper-grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".72"/>
+<path d="M45 257H715M57 266H704M68 274H692" fill="none" stroke="#715638" stroke-width="1.3" opacity=".6"/>
+<g fill="none" stroke="#58432d" stroke-linecap="round" stroke-linejoin="round">
+<path d="M127 210l28-113 138 16-28 113z" stroke-width="2.2"/><path d="M145 194l24-83 103 12-21 84zM161 128l81 9M157 145l78 9M153 162l76 9M149 179l68 8" stroke-width=".9"/>
+<path d="M175 89l18-16 105 13-14 17zM193 73l18-13 102 12-15 14z" fill="#cdb58d" stroke-width="1.7"/>
+<path d="M363 85c-21 42-38 94-47 143 20-22 43-65 59-111 3-10-1-23-12-32z" fill="#c8ad81" stroke-width="1.7"/>
+<path d="M365 85l94-38M369 91l89-44M454 47l19-8-11 16z" stroke-width="2"/>
+<path d="M480 205c0-16 11-27 28-27s28 11 28 27v31h-56zM475 204h66M486 178c4-7 12-11 22-11s18 4 22 11" fill="#b79a70" stroke-width="1.8"/>
+<path d="M489 181l8 51M502 179l4 54M518 180l-4 53M536 234l16 4 8 16h-93l8-16 15-4" stroke-width="1"/>
+<path d="M576 235c-2-24 9-41 28-44 20-3 36 10 39 30l-5 17h-58zM590 191c7-12 23-15 36-6M598 197c6-7 17-9 26-3" fill="#c2a77e" stroke-width="1.7"/>
+<path d="M614 183c-2-13 5-21 15-22s17 8 15 19M623 160c-9-10-5-25 7-31 14-7 27 5 25 18-2 10-13 18-24 18" stroke-width="1.4"/>
+<path d="M96 259l4 25h54l4-25M101 271h51M100 259c10-7 43-7 54 0M675 259l-8 25h-46l-7-25M629 270h42" stroke-width="1.3"/>
+</g>
+<g fill="none" stroke="#5f4932" stroke-width=".8" opacity=".55"><path d="M85 289h590M104 295h552M122 301h516"/></g>
+<text x="380" y="312" text-anchor="middle" fill="#624b31" font-family="Georgia,serif" font-size="10" letter-spacing="3" opacity=".78">A GENERAL STUDY OF ORDINARY THINGS</text>
+</svg>

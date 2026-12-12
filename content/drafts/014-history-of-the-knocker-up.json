@@ -1,0 +1,65 @@
+{
+  "slug": "history-of-the-knocker-up",
+  "title": "How the Knocker-Up Woke Industrial Towns Before Alarm Clocks",
+  "description": "In nineteenth-and early twentieth-century British mill towns, early-morning wake-up callers tapped bedroom windows with long poles for a few pence a week.",
+  "category": "Everyday objects and social routines",
+  "readingTime": "4 minute read",
+  "imageAlt": "Early-morning knocker-up in a British mill town tapping an upper bedroom window with a long cane pole",
+  "illustrationBrief": "A pre-dawn street engraving of a Lancashire terraced street showing a bundled-up knocker-up holding a twelve-foot bamboo pole tipped with flexible cane twigs up to a second-storey bedroom window while gas lamps flicker along the cobbles.",
+  "sections": [
+    {
+      "heading": "The Tyranny of the Six O'Clock Factory Bell",
+      "paragraphs": [
+        "When mechanized textile mills, ironworks, and railway depots reshaped British towns during the Industrial Revolution, punctuality became a strict financial necessity. Cotton spinning mills in Lancashire and woollen mills in Yorkshire began their shifts at half past five or six in the morning, locking their yard gates minutes after the factory bell stopped ringing. Workers who overslept faced heavy fines, loss of a day's wages, or outright dismissal. Yet throughout the nineteenth century, spring-driven mechanical alarm clocks were expensive, delicate instruments easily clogged by coal dust and damp air, and too quiet to wake exhausted weavers sleeping soundly after twelve-hour shifts. Into that gap stepped the knocker-up: a self-employed early-morning wake-up caller who patrolled darkened terraced streets before dawn and rapped on upstairs bedroom windows until the sleeper stirred."
+      ]
+    },
+    {
+      "heading": "Bamboo Poles, Snaggers, and Pea-Shooters",
+      "paragraphs": [
+        "To reach second-and third-storey bedroom panes without waking the entire street by shouting, a knocker-up carried a light, flexible bamboo or ash pole measuring between ten and sixteen feet long. Attached to the upper tip was a bundle of stiff cane twigs, braided wire, or a small wooden knob—known in Lancashire mill towns as a 'snagger'—designed to produce a sharp, rattling tap against glass without cracking the pane. Some practitioners preferred an even lighter tool. In London's East End docklands during the 1920s and 1930s, a well-known knocker-up named Mary Smith woke dockworkers and market porters in Limehouse by firing dried peas through a long tin pea-shooter at high tenement windows, a routine documented in contemporary British press photographs and London social histories. Working in cold rain, dense industrial fog, and winter sleet before gas streetlamps were lit on side alleys required steady footing and intimate familiarity with every courtyard and entry passage. Knockers-up wore heavy woollen greatcoats, thick clogged boots, and mufflers, carrying a small bull's-eye lantern clipped to their belt so they could read the chalked wake-up numbers on darkened doors without waking neighbouring households."
+      ]
+    },
+    {
+      "heading": "Chalk Marks and the Pre-Dawn Round",
+      "paragraphs": [
+        "A busy knocker-up served between sixty and a hundred households on a single morning round, beginning as early as half past three for railway signalmen and bakers and continuing until seven o'clock for shop assistants. Because different workers on the same street needed waking at different times, clients wrote their requested hour in chalk on their front door or stone window ledge the night before—a '5' for five o'clock, or a '5’4' for half past.",
+        "Strict unwritten etiquette governed the round. A conscientious knocker-up never walked away after a single tap; they waited on the cobbles below until a candle or gaslight flickered behind the curtain, a hand waved at the glass, or the resident rapped back from inside. On Saturday mornings, the knocker-up returned in daylight to collect a standard fee of threepence to sixpence per house.",
+        "In larger Lancashire mill districts, knockers-up guarded their beats with informal territorial understandings similar to those of crossing sweepers and chimney sweeps. When an elderly knocker-up retired, they occasionally sold or passed on their list of regular streets and chalk-marked doorways to a younger relative or neighbour, ensuring that dozens of mill hands would not oversleep during the transition."
+      ]
+    },
+    {
+      "heading": "Who Worked the Early Shift",
+      "paragraphs": [
+        "Census records from the National Archives in London and local industrial directories in Manchester, Oldham, and Bolton show that knocking-up was frequently carried out by older men and women who could no longer endure the physical pace of factory floors, as well as by night watchmen, lamplighters, and policemen looking to supplement modest wages. Some married couples split the labour: the husband walked the streets from four until six, while his wife took over the later rounds.",
+        "Occasionally, a knocker-up even employed another knocker-up—or stayed awake through the night reading by the kitchen range—because sleeping past four o'clock would ruin their reputation across an entire mill district overnight."
+      ]
+    },
+    {
+      "heading": "Cheap Alarm Clocks and the End of the Round",
+      "paragraphs": [
+        "The profession declined steadily between the 1920s and the 1940s as mass-produced wind-up alarm clocks—such as those made by Westclox and Smiths—became inexpensive enough for every working-class mantelpiece, and as electric lighting and radio broadcasts structured morning routines. Still, in isolated corners of Lancashire and Yorkshire textile towns, a handful of elderly knocker-ups continued walking their familiar rounds into the 1950s and early 1960s, maintained partly out of habit and loyalty by long-standing neighbours."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Science and Industry Museum, Manchester — Cotton Mills and Working-Class Routines in Lancashire",
+      "url": "https://www.scienceandindustrymuseum.org.uk/"
+    },
+    {
+      "title": "The National Archives (UK) — Nineteenth- and Early Twentieth-Century Census Occupational Records",
+      "url": "https://www.nationalarchives.gov.uk/"
+    },
+    {
+      "title": "London Museum — East End Working Life and Historic Street Trades",
+      "url": "https://www.londonmuseum.org.uk/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 14,
+  "sourceDocument": "Batch 2 (11 to 30 articles).pdf",
+  "editorialReviewNotes": []
+}

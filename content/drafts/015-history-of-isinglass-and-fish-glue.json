@@ -1,0 +1,66 @@
+{
+  "slug": "history-of-isinglass-and-fish-glue",
+  "title": "Isinglass and Fish Glue: How Sturgeon Bladders Clarified Beer and Mended Wood",
+  "description": "From medieval manuscript gilding and fine cabinetmaking to Victorian cask-ale breweries, the quiet industrial career of dried fish swim bladders.",
+  "category": "Everyday objects and social routines",
+  "readingTime": "4 minute read",
+  "imageAlt": "Translucent sheets of dried sturgeon isinglass beside a wooden cask and glass beaker",
+  "illustrationBrief": "A technical nineteenth-century apothecary and brewery engraving showing translucent rolled leaves of dried sturgeon isinglass beside a glass beaker of finings, an oak beer cask, and a bookbinder's glue pot.",
+  "sections": [
+    {
+      "heading": "An Unlikely By-Product of the Fishing Trade",
+      "paragraphs": [
+        "Before synthetic polymers, commercial pig-skin gelatin, and mechanical centrifuge filters modernized food processing and woodworking, craftspeople relied on a remarkably pure biological protein harvested from inside fish. Known in English as isinglass—an anglicization of the Middle Dutch word huizenblas, meaning sturgeon bladder—this translucent, horn-like material was prepared from the dried inner membrane of the swim bladder, the gas-filled organ that enables bony fish to control their buoyancy. Unlike coarse skin-and-bone glues boiled from slaughterhouse scraps, high-grade isinglass consisted almost entirely of clean, pale collagen. Over centuries, that chemical purity gave it an improbable double career: clarifying cloudy beer and wine in tavern cellars while binding gold leaf and delicate wooden joints in artists' and cabinetmakers' workshops."
+      ]
+    },
+    {
+      "heading": "The Caspian Sturgeon Trade and London Importers",
+      "paragraphs": [
+        "For centuries, the most prized isinglass in Europe came from the great sturgeons—beluga, sterlet, and Russian sturgeon—caught in the Volga River and the Caspian and Black Seas. Russian fishers slit open the swim bladders, washed them thoroughly in cold water, peeled away the outer muscular membrane, and stretched the pearly inner lining onto wooden boards to dry in the sun and wind before rolling them into twisted 'staples' or flat 'leaf' sheets for export.",
+        "London, Amsterdam, and Hamburg merchants imported Russian isinglass in bales alongside hemp and tallow, while British and North American processors later developed cheaper domestic equivalents using the swim bladders of cod, hake, and ling landed at North Atlantic ports.",
+        "Because high-grade Russian sturgeon bladder was expensive, nineteenth-century British and American trade manuals devoted considerable attention to detecting adulterated isinglass. Unscrupulous dealers sometimes mixed strips of salted cod skin, sheep intestine, or cheap bone gelatin into bales of true sturgeon leaf; brewers tested samples by dissolving a weighed pinch in warm water and inspecting the clarity and fibrous texture of the resulting gel."
+      ]
+    },
+    {
+      "heading": "How Isinglass Finings Cleared Cask Ale",
+      "paragraphs": [
+        "By the late eighteenth and nineteenth centuries, the largest commercial consumer of isinglass in Britain was the brewing industry. Traditional cask-conditioned ale left the brewery containing suspended yeast cells and protein haze that made the beer murky and bitter if poured before settling. Brewers dissolved shredded isinglass in a mild organic acid— historically sour beer or tartaric acid—to produce a viscous, jelly-like liquid known as finings. When a cellarman poured a measure of isinglass finings into a wooden beer barrel and rolled it gently, the positively charged collagen molecules attracted negatively charged yeast particles like microscopic magnets. Within hours, the bound clumps grew heavy enough to sink to the bottom of the cask, leaving the beer above bright and clear without altering its flavour.",
+        "Brewers carefully graded isinglass by origin and clarity, noting that fine Russian leaf dissolved more cleanly in cold cellar temperatures than coarser North Atlantic varieties. Because each wooden cask returned to the brewery had to be washed and recoopered, cellar accounts routinely recorded separate line items for hops, malt, yeast, and weekly gallons of finings."
+      ]
+    },
+    {
+      "heading": "Manuscript Illumination and Luthier’s Glue",
+      "paragraphs": [
+        "Outside the brewery, gentle simmering converted isinglass into a crystal-clear, exceptionally strong adhesive prized in fine crafts. Medieval European manuscript illuminators brushed diluted sturgeon glue onto vellum as a flexible size beneath sheets of beaten gold leaf, knowing it would not crack when parchment pages were turned. Conservation records at the Victoria and Albert Museum and the British Library confirm its widespread use in bookbinding, parchment repair, and pastel fixatives.",
+        "Musical instrument makers and fine furniture restorers similarly valued liquid fish glue because it remained workable at room temperature longer than hot animal hide glue, dried to a rigid joint without staining light woods, and could still be softened cleanly with warm water decades later when an instrument needed repair."
+      ]
+    },
+    {
+      "heading": "Confectionery Jellies and Industrial Replacements",
+      "paragraphs": [
+        "Until the mid-nineteenth century, when patented methods for extracting purified gelatin from cattle hides and bones made commercial jelly powders affordable, isinglass also thickened aristocratic table jellies and blancmanges in cookery books from Hannah Glasse to Eliza Acton. In the twentieth century, polyvinyl acetate glues replaced fish glue in ordinary carpentry, and mechanical filtration displaced finings in large-scale bottled beer production. Yet traditional cask-ale brewers in Britain still use isinglass finings today, and violin makers and paper conservators continue keeping small jars of sturgeon glue on their workbenches —maintaining a quiet craft link to an ancient riverside trade."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Science Museum Group Collection — Brewing Finings and Historic Chemical Samples",
+      "url": "https://collection.sciencemuseumgroup.org.uk/"
+    },
+    {
+      "title": "Victoria and Albert Museum — Conservation Department: Historic Adhesives and Gilding Materials",
+      "url": "https://www.vam.ac.uk/"
+    },
+    {
+      "title": "British Library — Medieval Manuscript Illumination Techniques and Historical Cookery Collections",
+      "url": "https://www.bl.uk/"
+    }
+  ],
+  "status": "draft",
+  "published": null,
+  "image": "images/history-engraving.svg",
+  "archiveBatch": "Boring History — Batch 1",
+  "archiveArticleNumber": 15,
+  "sourceDocument": "Batch 2 (11 to 30 articles).pdf",
+  "editorialReviewNotes": []
+}

@@ -1,7 +1,0 @@
-[build]
-  command = "node scripts/publish-scheduled.mjs && node scripts/build.mjs && node scripts/check-output.mjs"
-  publish = "dist"
-
-[build.environment]
-  NODE_VERSION = "22"
-  BASE_PATH = ""
