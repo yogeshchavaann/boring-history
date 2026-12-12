@@ -19,7 +19,7 @@ npm run build
 npm run check
 ```
 
-The generated website is written to `dist/`. For a local preview, serve that folder with any static file server. The default local build uses the GitHub Pages project path `/boring-history`. When Cloudflare Pages sets `CF_PAGES=1`, the build automatically switches to root-relative paths and uses `https://randomboringhistory.pages.dev` as its default canonical origin.
+The generated website is written to `dist/`. For a local preview, serve that folder with any static file server. The default local build uses the GitHub Pages project path `/boring-history`. When Cloudflare Pages sets `CF_PAGES=1`, the build automatically switches to root-relative paths and uses `https://boringhistory.pages.dev` as its default canonical origin.
 
 ## Adding and publishing a story
 
@@ -55,8 +55,8 @@ Stories should be researched, original, readable historical essays, not automati
 
 ## Hosting and monetisation plan
 
-Cloudflare Pages is the planned free primary host, using the project address `https://randomboringhistory.pages.dev`. GitHub Pages remains a development preview. No paid domain or hosting package is required for the initial public launch.
+Cloudflare Pages is the planned free primary host, using the project address `https://boringhistory.pages.dev`. GitHub Pages remains a development preview. No paid domain or hosting package is required for the initial public launch.
 
-Cloudflare Pages Git integration settings: production branch `main`, build command `npm run build`, and build output directory `dist`. The build detects the `CF_PAGES=1` environment variable and switches to root-relative paths automatically. Its default canonical origin is `https://randomboringhistory.pages.dev`; if the Cloudflare project name changes, set the `SITE_URL` production environment variable to the actual `pages.dev` origin.
+Cloudflare Pages Git integration settings: production branch `main`, build command `npm run build`, and build output directory `dist`. The build detects the `CF_PAGES=1` environment variable and switches to root-relative paths automatically. Its default canonical origin is `https://boringhistory.pages.dev`; if the Cloudflare project name changes, set the `SITE_URL` production environment variable to the actual `pages.dev` origin.
 
 Google AdSense should only be added after the Cloudflare deployment is live and the site has been reviewed for content quality, navigation, privacy disclosures and policy compliance. Publisher IDs, verification tags and `ads.txt` entries must come from the user's own AdSense account and must never be guessed or committed as placeholders.

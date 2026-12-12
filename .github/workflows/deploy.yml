@@ -45,7 +45,7 @@ jobs:
           npm run check
         env:
           CF_PAGES: "1"
-          SITE_URL: https://randomboringhistory.pages.dev
+          SITE_URL: https://boringhistory.pages.dev
 
       - name: Build GitHub Pages development preview
         run: node scripts/build.mjs

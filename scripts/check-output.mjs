@@ -35,7 +35,7 @@ const published = allStories.filter((story) =>
 
 const IS_CLOUDFLARE_PAGES = process.env.CF_PAGES === "1";
 const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" || IS_CLOUDFLARE_PAGES ? "" : "/boring-history")).replace(/\/+$/, "");
-const SITE_URL = (process.env.SITE_URL || (IS_CLOUDFLARE_PAGES ? "https://randomboringhistory.pages.dev" : (process.env.URL || "https://yogeshchavaann.github.io"))).replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || (IS_CLOUDFLARE_PAGES ? "https://boringhistory.pages.dev" : (process.env.URL || "https://yogeshchavaann.github.io"))).replace(/\/+$/, "");
 
 const failures = [];
 function check(condition, message) {
