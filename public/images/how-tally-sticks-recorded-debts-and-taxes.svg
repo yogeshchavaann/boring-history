@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">How Tally Sticks Recorded Debts and Taxes Before Paper Ledgers</title><desc id="desc">Notched wooden tally sticks and their split matching halves lie beside an account book.</desc>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".17"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".12"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#6a5135" stroke-width=".65" opacity=".32"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".76"/>
+<path d="M29 29h18m-18 0v18M731 29h-18m18 0v18M29 311h18m-18 0v-18M731 311h-18m18 0v-18" fill="none" stroke="#715638" stroke-width="1.4" opacity=".65"/>
+<g fill="none" stroke="#715638" stroke-width=".55" opacity=".16"><path d="M42 47l25 0m-18 7h37m-42 7h24m583-14h25m-37 7h31m-22 7h29M48 285h80m-62 6h105m420-6h80m-60 6h103"/><path d="M45 72l31-18m-21 32l27-16m572 2l31-18m-40 34l29-16M55 277l28-17m574 18l28-17"/></g>
+
+<g stroke="#58432d" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M93 228l21-20 490 0 22 20-20 33H112z" fill="#8a6d49" stroke-width="2"/><path d="M118 225h489M128 239h470M139 251h448" stroke-width=".8" opacity=".7"/>
+ <path d="M157 96l330 23-9 29-329-23z" fill="#bd9e6e" stroke-width="2"/><path d="M165 103l314 22" stroke-width=".8"/>
+ <path d="M172 100l-4 18m20-17l-4 18m20-17l-4 18m20-16l-4 18m20-17l-4 18m20-16l-4 18m20-17l-4 18m20-16l-4 18m20-16l-4 18m20-16l-4 18m20-15l-4 18m20-15l-4 18m20-15l-4 18m20-14l-4 17" stroke-width="2"/>
+ <path d="M170 167l375 29-11 35-375-30z" fill="#d1b386" stroke-width="2"/><path d="M189 177l-4 23m33-21l-4 24m34-21l-4 24m33-21l-4 24m33-21l-4 24m34-21l-4 24m33-20l-4 24m34-20l-4 24m33-20l-4 24m34-20l-4 24m33-20l-4 24" stroke-width="2"/>
+ <path d="M552 97l62 5-4 124-62-5z" fill="#e3d4b5" stroke-width="1.5"/><path d="M570 117l30 2m-30 12l30 2m-30 12l30 2m-30 12l30 2m-30 12l30 2m-30 12l30 2" stroke-width=".9"/>
+</g>
+<path d="M55 292H705M72 299H688" fill="none" stroke="#715638" stroke-width=".9" opacity=".35"/>
+</svg>

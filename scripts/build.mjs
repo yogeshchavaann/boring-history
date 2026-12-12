@@ -98,7 +98,8 @@ function articleHtml(story, stories) {
   const title = story.title + " — Boring History";
   const description = story.description;
   const canonical = "/history/" + story.slug + "/";
-  const imageUrl = sitePath(story.image);
+  const storyImage = story.image === "images/history-engraving.svg" ? "images/" + story.slug + ".svg" : story.image;
+  const imageUrl = sitePath(storyImage);
   const sections = story.sections.map((section) => {
     const paragraphs = section.paragraphs.map((paragraph) => '<p>' + escapeHtml(paragraph) + '</p>').join("\n");
     return '<section class="story-section"><h2>' + escapeHtml(section.heading) + '</h2>' + paragraphs + '</section>';
@@ -122,7 +123,7 @@ function articleHtml(story, stories) {
   };
 
   return [
-    commonHead({ title, description, canonical, image: story.image }),
+    commonHead({ title, description, canonical, image: storyImage }),
     '<body>',
     '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '" aria-label="Boring History — surprise me"><span class="brandmark">B</span><span>Boring<span class="brandlight">History</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a><a class="coffee-link" href="https://buymeacoffee.com/yogeshchavan" target="_blank" rel="noopener noreferrer" aria-label="Buy me a coffee">☕ Buy me a coffee</a></nav></div></header>',
     '<div class="page-frame">',

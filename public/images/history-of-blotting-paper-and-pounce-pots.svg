@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">How Writers Dried Wet Ink: Pounce Pots and Blotting Paper</title><desc id="desc">A writing desk holds blotting paper, a rocker blotter, a pounce shaker and a quill.</desc>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".17"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".12"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#6a5135" stroke-width=".65" opacity=".32"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".76"/>
+<path d="M29 29h18m-18 0v18M731 29h-18m18 0v18M29 311h18m-18 0v-18M731 311h-18m18 0v-18" fill="none" stroke="#715638" stroke-width="1.4" opacity=".65"/>
+<g fill="none" stroke="#715638" stroke-width=".55" opacity=".16"><path d="M42 47l25 0m-18 7h37m-42 7h24m583-14h25m-37 7h31m-22 7h29M48 285h80m-62 6h105m420-6h80m-60 6h103"/><path d="M45 72l31-18m-21 32l27-16m572 2l31-18m-40 34l29-16M55 277l28-17m574 18l28-17"/></g>
+
+<g stroke="#58432d" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M89 247h585l-14 29H101z" fill="#856b4b" stroke-width="2"/><path d="M110 276v15m537-15v15" stroke-width="3"/>
+ <path d="M143 226l25-76 180 17-20 78z" fill="#e9dcc0" stroke-width="1.8"/><path d="M160 216l23-57 149 14-17 58z" fill="none" stroke-width="1"/><path d="M178 176l123 12m-128 5l120 12m-124 4l117 12" stroke-width=".7" opacity=".65"/>
+ <path d="M350 231q-13-27 9-48l104 9q20 18 3 42z" fill="#b9a17a" stroke-width="2"/><path d="M364 190q51-14 89 3M359 205h101" stroke-width="1"/><path d="M375 183l-9-16m25 13l-3-19m28 22l5-20m22 26l11-14" stroke-width="1"/>
+ <path d="M502 214q-10-22 9-38 21-18 49-7l16 20-11 29z" fill="#8d7552" stroke-width="2"/><path d="M508 178q25-21 54-5l8 12-64 4z" fill="#c4ad84" stroke-width="1.4"/><path d="M514 171l8-26 33 0 10 28" fill="none" stroke-width="1.5"/><circle cx="539" cy="145" r="4" fill="#58432d" stroke="none"/>
+ <path d="M618 96q-20 52-57 91" fill="none" stroke-width="2.5"/><path d="M616 94q8-15 18-9-4 16-18 18" fill="#d7c49f" stroke-width="1.2"/>
+</g>
+<path d="M55 292H705M72 299H688" fill="none" stroke="#715638" stroke-width=".9" opacity=".35"/>
+</svg>

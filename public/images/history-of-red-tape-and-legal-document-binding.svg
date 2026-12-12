@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">The Literal History of Red Tape and Legal Document Binding</title><desc id="desc">A clerk’s bundle of parchment papers is tied tightly with a red woven ribbon.</desc>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".17"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".12"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#6a5135" stroke-width=".65" opacity=".32"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".76"/>
+<path d="M29 29h18m-18 0v18M731 29h-18m18 0v18M29 311h18m-18 0v-18M731 311h-18m18 0v-18" fill="none" stroke="#715638" stroke-width="1.4" opacity=".65"/>
+<g fill="none" stroke="#715638" stroke-width=".55" opacity=".16"><path d="M42 47l25 0m-18 7h37m-42 7h24m583-14h25m-37 7h31m-22 7h29M48 285h80m-62 6h105m420-6h80m-60 6h103"/><path d="M45 72l31-18m-21 32l27-16m572 2l31-18m-40 34l29-16M55 277l28-17m574 18l28-17"/></g>
+
+<g stroke="#58432d" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M162 242l48-147 315 37-49 144z" fill="#d5c19d" stroke-width="2"/><path d="M179 229l44-120 279 34-42 119z" fill="#eee0c3" stroke-width="1.2"/><path d="M200 119l267 34M194 138l265 33M189 157l259 33M183 176l254 32M178 195l248 31" fill="none" stroke-width=".8" opacity=".6"/>
+ <path d="M213 92l35-22 300 37-32 24z" fill="#e8d8b8" stroke-width="1.7"/><path d="M228 87l39-20 287 36" fill="none" stroke-width=".9"/>
+ <path d="M299 82l-21 180M457 102l-23 180" stroke="#a14f3d" stroke-width="17"/><path d="M292 82l-21 180M450 102l-23 180" stroke="#d48a70" stroke-width="2" opacity=".7"/>
+ <path d="M276 163q-28 25-11 42 16 16 39-7l38-34-17-12-31 25q-10 7-15 0t7-14zM431 187q29 21 43 2 12-18-12-35l-37-27-15 15 32 23q9 7 3 14t-14-4z" fill="#a14f3d" stroke-width="2"/>
+ <path d="M532 233l44 11-8 25-48-11z" fill="#8e7756" stroke-width="1.5"/><path d="M566 240l36 12-9 20-40-9z" fill="#b69b70" stroke-width="1.2"/>
+</g>
+<path d="M55 292H705M72 299H688" fill="none" stroke="#715638" stroke-width=".9" opacity=".35"/>
+</svg>

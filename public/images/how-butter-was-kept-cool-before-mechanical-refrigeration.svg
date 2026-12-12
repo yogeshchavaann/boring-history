@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">How Butter Was Kept Cool Before Mechanical Refrigeration</title><desc id="desc">A springhouse, cold-water trough and covered butter crock show household cooling before refrigeration.</desc>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".17"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".12"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#6a5135" stroke-width=".65" opacity=".32"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".76"/>
+<path d="M29 29h18m-18 0v18M731 29h-18m18 0v18M29 311h18m-18 0v-18M731 311h-18m18 0v-18" fill="none" stroke="#715638" stroke-width="1.4" opacity=".65"/>
+<g fill="none" stroke="#715638" stroke-width=".55" opacity=".16"><path d="M42 47l25 0m-18 7h37m-42 7h24m583-14h25m-37 7h31m-22 7h29M48 285h80m-62 6h105m420-6h80m-60 6h103"/><path d="M45 72l31-18m-21 32l27-16m572 2l31-18m-40 34l29-16M55 277l28-17m574 18l28-17"/></g>
+
+<g stroke="#58432d" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M72 235V111l42-39h204l45 39v124" fill="#bca27a" stroke-width="2.4"/><path d="M82 111h271M99 111V95l28-23m168 0 34 27v12M118 124v100m51-100v100m53-100v100m51-100v100m51-100v100" fill="none" stroke-width="1.1" opacity=".72"/>
+ <path d="M57 235h330v24H57z" fill="#89704e" stroke-width="2"/><path d="M72 244q20-9 39 0t39 0t39 0t39 0t39 0t39 0t39 0t39 0" fill="none" stroke-width="1"/>
+ <path d="M432 251q-6-42 20-63 20-18 59-18t58 18q25 21 20 63z" fill="#cbb48b" stroke-width="2.3"/><path d="M426 251h171M444 216q64 25 134 0M452 202q57 22 118 0" fill="none" stroke-width="1"/>
+ <path d="M445 170q9-45 57-49 47 4 57 49l-12 13H457z" fill="#d5c19c" stroke-width="2.2"/><path d="M451 171q48 12 102 0M471 140q30 12 61 0" fill="none" stroke-width="1"/>
+ <path d="M480 180q3-18 23-20t24 20v9h-47z" fill="#dfc18a" stroke-width="1.5"/><path d="M490 178h28" stroke-width="1"/>
+ <path d="M626 88q-22 38-21 74" fill="none" stroke-width="3"/><path d="M604 162q-17 20 0 29 17-9 0-29z" fill="#9eac9a" stroke-width="1.2"/>
+</g>
+<path d="M55 292H705M72 299H688" fill="none" stroke="#715638" stroke-width=".9" opacity=".35"/>
+</svg>

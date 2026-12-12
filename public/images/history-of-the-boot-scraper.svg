@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">The Quiet Necessity of the Cast-Iron Boot Scraper</title><desc id="desc">An ornate cast-iron scraper stands by a stone doorway as muddy boots are cleaned.</desc>
+<defs>
+<pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#82694a" opacity=".17"/><circle cx="10" cy="9" r=".45" fill="#82694a" opacity=".13"/><path d="M5 13h2" stroke="#82694a" stroke-width=".35" opacity=".12"/></pattern>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V8" stroke="#6a5135" stroke-width=".65" opacity=".32"/></pattern>
+</defs>
+<rect width="760" height="340" fill="#ddc9a8"/><rect width="760" height="340" fill="url(#grain)"/>
+<rect x="18" y="17" width="724" height="306" fill="none" stroke="#715638" stroke-width="1.2" opacity=".76"/>
+<path d="M29 29h18m-18 0v18M731 29h-18m18 0v18M29 311h18m-18 0v-18M731 311h-18m18 0v-18" fill="none" stroke="#715638" stroke-width="1.4" opacity=".65"/>
+<g fill="none" stroke="#715638" stroke-width=".55" opacity=".16"><path d="M42 47l25 0m-18 7h37m-42 7h24m583-14h25m-37 7h31m-22 7h29M48 285h80m-62 6h105m420-6h80m-60 6h103"/><path d="M45 72l31-18m-21 32l27-16m572 2l31-18m-40 34l29-16M55 277l28-17m574 18l28-17"/></g>
+
+<g stroke="#58432d" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M64 245H696M92 245l-9 38h588l-8-38" fill="#c5aa7e" stroke-width="2"/><path d="M91 255h578M99 266h562M111 277h536" fill="none" stroke-width=".8" opacity=".6"/>
+ <path d="M252 240V116q0-16 16-16t16 16v124M473 240V116q0-16 16-16t16 16v124" fill="#756047" stroke-width="3"/><path d="M252 130h253M252 218h253" stroke-width="2.5"/>
+ <path d="M275 130q15 34 77 40h50q59-6 74-40v88q-18 21-70 23h-61q-52-2-70-23z" fill="#b59a70" stroke-width="2.5"/><path d="M289 153h224M292 169h218M292 185h218" stroke-width=".8" opacity=".7"/>
+ <path d="M245 99q22-20 45 0M466 99q22-20 45 0" fill="none" stroke-width="2.2"/><circle cx="267" cy="82" r="10" fill="#8f7655" stroke-width="2"/><circle cx="488" cy="82" r="10" fill="#8f7655" stroke-width="2"/>
+ <path d="M545 228q22-22 53-4l18 19-8 22-61-1-20-16zM604 231q23-19 48 0l13 17-6 18-52-2-18-13z" fill="#4c3a2a" stroke-width="2"/><path d="M553 231l8 21M614 230l6 23" stroke="#c7ad80" stroke-width="1.2"/>
+ <g fill="#58432d" stroke="none"><circle cx="537" cy="273" r="3"/><circle cx="575" cy="282" r="2.5"/><circle cx="648" cy="276" r="3"/><circle cx="180" cy="277" r="2"/><circle cx="202" cy="286" r="2.5"/></g>
+ <path d="M109 239q18-7 37 0M119 231l-6-17m18 14l7-19m9 25l10-13" fill="none" stroke-width="1.2"/>
+</g>
+<path d="M55 292H705M72 299H688" fill="none" stroke="#715638" stroke-width=".9" opacity=".35"/>
+</svg>
