@@ -4,7 +4,8 @@
   "private": true,
   "description": "One unexpectedly long, deliberately ordinary history at a time.",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "publish:scheduled": "node scripts/publish-scheduled.mjs"
   },
   "engines": {
     "node": ">=20"
