@@ -69,6 +69,7 @@ function footer() {
     '<nav aria-label="Site information">',
     '<a href="' + sitePath("about/") + '">About</a>',
     '<a href="' + sitePath("privacy/") + '">Privacy</a>',
+    '<a href="' + sitePath("editorial/") + '">Editorial</a>',
     '<a href="' + sitePath("contact/") + '">Contact</a>',
     '</nav>',
     '</footer>'
@@ -123,7 +124,7 @@ function articleHtml(story, stories) {
     '<figure class="hero-figure">',
     '<img class="hero-image" src="' + imageUrl + '" alt="' + escapeHtml(story.imageAlt) + '" width="760" height="340" fetchpriority="high">',
     '</figure>',
-    '<div class="generator-wrap"><button class="generate-button" type="button" data-generate>Generate Another Boring History</button></div>',
+    '<div class="generator-wrap"><a class="generate-button" href="' + sitePath("history/" + (stories.find((item) => item.slug !== story.slug) || stories[0]).slug + "/") + '" data-generate>Generate Another Boring History</a></div>',
     '<article>',
     '<h1 class="article-title">' + escapeHtml(story.title) + '</h1>',
     '<p class="dek">' + escapeHtml(story.description) + '</p>',
@@ -159,17 +160,26 @@ function simplePage({ title, description, slug, body }) {
   ].join("\n");
 }
 
-const stories = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
-if (!Array.isArray(stories) || stories.length < 2) {
+const allStories = JSON.parse(fs.readFileSync(STORIES_FILE, "utf8"));
+if (!Array.isArray(allStories) || allStories.length < 2) {
   throw new Error("Add at least two stories before building the random generator.");
 }
+const stories = allStories.filter((story) =>
+  !["scheduled", "draft", "archived"].includes(story.status || "published")
+);
+if (stories.length < 2) {
+  throw new Error("At least two stories must be published before building the random generator.");
+}
 const seen = new Set();
-for (const story of stories) {
+for (const story of allStories) {
   if (!story.slug || !safeSlug(story.slug) || seen.has(story.slug)) {
     throw new Error("Every story needs a unique lowercase hyphenated slug.");
   }
   if (!story.title || !story.description || !Array.isArray(story.sections) || !story.sources?.length) {
     throw new Error("Story is missing required editorial fields: " + story.slug);
+  }
+  if (story.status === "scheduled" && (!story.publishAt || Number.isNaN(Date.parse(story.publishAt)))) {
+    throw new Error("Scheduled story needs a valid publishAt timestamp: " + story.slug);
   }
   seen.add(story.slug);
 }
@@ -206,8 +216,8 @@ const rootHtml = [
 ].join("\n");
 writeFile("index.html", rootHtml);
 
-const aboutBody = '<p>Boring History is a small corner of the internet devoted to the ordinary details of the past: everyday objects, routines, materials, habits and administrative arrangements that rarely receive dramatic treatment.</p><p>There are no topic menus and no list of recommendations. Open the site and it will choose one story for you. When you finish, or simply feel like changing the subject, generate another.</p><p>We aim to publish careful, readable accounts supported by references. History is rarely as tidy as a short summary makes it seem, so uncertainty and disagreement should be acknowledged where they matter.</p>';
-const privacyBody = '<p>This site is designed to work without user accounts, forms, or a first-party tracking system. The static pages do not intentionally set analytics or advertising cookies.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information such as request data and server logs to deliver and secure the service. Please consult GitHub\\u2019s privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>';
+const aboutBody = '<p>Boring History is a small corner of the internet devoted to the ordinary details of the past: everyday objects, routines, materials, habits and administrative arrangements that rarely receive dramatic treatment.</p><p>There are no topic menus and no list of recommendations. Open the site and it will choose one story for you. When you finish, or simply feel like changing the subject, generate another.</p><p>We aim to publish careful, readable accounts supported by references. History is rarely as tidy as a short summary makes it seem, so uncertainty and disagreement should be acknowledged where they matter.</p><p>Stories are prepared before publication and are not generated live in response to a visit. Our small publishing queue releases reviewed articles on a schedule.</p>';
+const privacyBody = "<p>This site does not require accounts, forms or personal information to read its articles. It does not currently use advertising cookies or third-party analytics.</p><p>The Generate Another button uses browser session storage to remember a small number of recently viewed article slugs during the current tab session. This helps avoid showing the same story repeatedly. The list stays in your browser and is cleared when the tab session ends; it is not sent to the site.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information, such as request data and server logs, to deliver and secure the service. Please consult GitHub's privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>";
 const contactBody = '<p>Found an error, have a correction, or want to point us toward a useful historical source? We welcome careful corrections and relevant references.</p><p>The project currently accepts contact through its <a href="https://github.com/yogeshchavaann/boring-history/issues" target="_blank" rel="noopener noreferrer">public GitHub issue tracker</a>.</p><p>Please include the article title and the source that supports your correction.</p>';
 
 writeFile("about/index.html", simplePage({
@@ -222,6 +232,13 @@ writeFile("privacy/index.html", simplePage({
   slug: "privacy",
   body: privacyBody
 }));
+const editorialBody = "<p>Boring History is interested in ordinary subjects, not in making ordinary evidence sound more certain than it is.</p><p>Articles are drafted from sources that readers can check. We prefer museum collections, national archives, academic publications, primary documents and reputable historical institutions. Source links are listed at the end of each story.</p><p>Dates and origins are described cautiously when the surviving evidence is incomplete or when institutions give different accounts. A patent date, a first commercial sale and widespread adoption are not necessarily the same event.</p><p>We aim to distinguish documented facts from interpretation, avoid invented quotations, and acknowledge limits in the historical record. A source list does not mean every source agrees on every detail; readers should consult the linked material for context.</p><p>Articles are prepared and checked before they enter the scheduled publishing queue. The site does not generate a new historical essay live for each visitor.</p><p>Corrections are welcome. Please include the article title, the claim in question and a reliable source that supports the correction.</p>";
+writeFile("editorial/index.html", simplePage({
+  title: "How we research these histories",
+  description: "The sourcing and correction principles behind Boring History articles.",
+  slug: "editorial",
+  body: editorialBody
+}));
 writeFile("contact/index.html", simplePage({
   title: "Contact and corrections",
   description: "How to send a correction or suggest a historical source.",
@@ -233,6 +250,7 @@ const urls = [
   { loc: SITE_URL + sitePath(""), lastmod: TODAY },
   { loc: SITE_URL + sitePath("about/"), lastmod: TODAY },
   { loc: SITE_URL + sitePath("privacy/"), lastmod: TODAY },
+  { loc: SITE_URL + sitePath("editorial/"), lastmod: TODAY },
   { loc: SITE_URL + sitePath("contact/"), lastmod: TODAY },
   ...stories.map((story) => ({
     loc: SITE_URL + sitePath("history/" + story.slug + "/"),
