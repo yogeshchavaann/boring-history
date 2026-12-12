@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DIST = path.join(ROOT, "dist");
 const STORIES_FILE = path.join(ROOT, "content", "stories.json");
-const BASE_PATH = (process.env.BASE_PATH || "/boring-history").replace(/\/+$/, "");
-const SITE_URL = (process.env.SITE_URL || "https://yogeshchavaann.github.io").replace(/\/+$/, "");
+const BASE_PATH = (process.env.BASE_PATH !== undefined ? process.env.BASE_PATH : (process.env.NETLIFY === "true" ? "" : "/boring-history")).replace(/\/+$/, "");
+const SITE_URL = (process.env.SITE_URL || process.env.URL || "https://yogeshchavaann.github.io").replace(/\/+$/, "");
 const TODAY = new Date().toISOString().slice(0, 10);
 
 function escapeHtml(value = "") {
