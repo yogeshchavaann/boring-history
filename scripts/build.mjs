@@ -45,6 +45,7 @@ function commonHead({ title, description, canonical, image, noindex = false }) {
     '<head>',
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<meta name="theme-color" content="#f7a09a">',
     '<title>' + escapeHtml(title) + '</title>',
     '<meta name="description" content="' + escapeHtml(description) + '">',
     '<link rel="canonical" href="' + escapeHtml(canonicalUrl) + '">',
@@ -118,8 +119,8 @@ function articleHtml(story, stories) {
   return [
     commonHead({ title, description, canonical, image: story.image }),
     '<body>',
+    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '" aria-label="Boring History — surprise me"><span class="brandmark">B</span><span>Boring<span class="brandlight">History</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a></nav></div></header>',
     '<div class="page-frame">',
-    '<header class="masthead"><a href="' + sitePath("") + '" aria-label="Boring History — surprise me"><span class="wordmark">BORING HISTORY.</span></a></header>',
     '<main class="reading-column">',
     '<figure class="hero-figure">',
     '<img class="hero-image" src="' + imageUrl + '" alt="' + escapeHtml(story.imageAlt) + '" width="760" height="340" fetchpriority="high">',
@@ -147,8 +148,9 @@ function simplePage({ title, description, slug, body }) {
   const canonical = slug ? "/" + slug + "/" : "/";
   return [
     commonHead({ title: title + " — Boring History", description, canonical, noindex: false }),
-    '<body><div class="page-frame">',
-    '<header class="masthead"><a href="' + sitePath("") + '"><span class="wordmark">BORING HISTORY.</span></a></header>',
+    '<body>',
+    '<header class="masthead"><div class="masthead-inner"><a class="brand" href="' + sitePath("") + '"><span class="brandmark">B</span><span>Boring<span class="brandlight">History</span></span></a><nav aria-label="Primary navigation"><a href="' + sitePath("about/") + '">About</a><a href="' + sitePath("editorial/") + '">Editorial</a><a href="' + sitePath("contact/") + '">Contact</a></nav></div></header>',
+    '<div class="page-frame">',
     '<main class="reading-column simple-page"><h1 class="article-title">' + escapeHtml(title) + '</h1>',
     body,
     '<p class="return-line"><a href="' + sitePath("") + '">Return to an entirely different piece of history.</a></p>',
@@ -234,7 +236,7 @@ const rootHtml = [
     noindex: true
   }),
   '<body class="random-entry">',
-  '<main class="entry-message"><p class="wordmark">BORING HISTORY.</p><p>Finding something suitably uneventful…</p>',
+  '<main class="entry-message"><p class="entry-mark"><span class="brandmark">B</span> BORING HISTORY.</p><p>Finding something suitably uneventful…</p>',
   '<noscript><p><a href="' + firstStoryUrl + '">Read a random piece of boring history</a></p></noscript></main>',
   configScript(stories, ""),
   '</body></html>'
@@ -242,7 +244,7 @@ const rootHtml = [
 writeFile("index.html", rootHtml);
 
 const aboutBody = '<p>Boring History is a small corner of the internet devoted to the ordinary details of the past: everyday objects, routines, materials, habits and administrative arrangements that rarely receive dramatic treatment.</p><p>There are no topic menus and no list of recommendations. Open the site and it will choose one story for you. When you finish, or simply feel like changing the subject, generate another.</p><p>We aim to publish careful, readable accounts supported by references. History is rarely as tidy as a short summary makes it seem, so uncertainty and disagreement should be acknowledged where they matter.</p><p>Stories are prepared before publication and are not generated live in response to a visit. Our small publishing queue releases reviewed articles on a schedule.</p>';
-const privacyBody = "<p>This site does not require accounts, forms or personal information to read its articles. It does not currently use advertising cookies or third-party analytics.</p><p>The Generate Another button uses browser session storage to remember a small number of recently viewed article slugs during the current tab session. This helps avoid showing the same story repeatedly. The list stays in your browser and is cleared when the tab session ends; it is not sent to the site.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information, such as request data and server logs, to deliver and secure the service. Please consult GitHub's privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>";
+const privacyBody = "<p>This site does not require accounts, forms or personal information to read its articles. It does not currently use advertising cookies or third-party analytics.</p><p>The site's typography uses DM Sans and Space Grotesk through Google Fonts. Your browser may contact Google's font servers to retrieve these fonts; system sans-serif fonts are used as a fallback if they are unavailable. Please consult Google's privacy information for details about its processing.</p><p>The Generate Another button uses browser session storage to remember a small number of recently viewed article slugs during the current tab session. This helps avoid showing the same story repeatedly. The list stays in your browser and is cleared when the tab session ends; it is not sent to the site.</p><p>The site is hosted using GitHub Pages. The hosting provider may process technical information, such as request data and server logs, to deliver and secure the service. Please consult GitHub's privacy statement for details about its processing.</p><p>Advertising is not currently enabled. If advertising or analytics services are added in the future, this page will be updated to describe the providers and any relevant cookies or data processing before those services are used.</p><p>For privacy questions, use the contact route below.</p>";
 const contactBody = '<p>Found an error, have a correction, or want to point us toward a useful historical source? We welcome careful corrections and relevant references.</p><p>The project currently accepts contact through its <a href="https://github.com/yogeshchavaann/boring-history/issues" target="_blank" rel="noopener noreferrer">public GitHub issue tracker</a>.</p><p>Please include the article title and the source that supports your correction.</p>';
 
 writeFile("about/index.html", simplePage({
