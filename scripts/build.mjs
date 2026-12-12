@@ -124,7 +124,7 @@ function articleHtml(story, stories) {
     '<figure class="hero-figure">',
     '<img class="hero-image" src="' + imageUrl + '" alt="' + escapeHtml(story.imageAlt) + '" width="760" height="340" fetchpriority="high">',
     '</figure>',
-    '<div class="generator-wrap"><a class="generate-button" href="' + sitePath("history/" + (stories.find((item) => item.slug !== story.slug) || stories[0]).slug + "/") + '" data-generate>Generate Another Boring History</a></div>',
+    '<div class="generator-wrap"><a class="generate-button" href="' + sitePath("history/" + stories[(stories.findIndex((item) => item.slug === story.slug) + 1) % stories.length].slug + "/") + '" data-generate>Generate Another Boring History</a></div>',
     '<article>',
     '<h1 class="article-title">' + escapeHtml(story.title) + '</h1>',
     '<p class="dek">' + escapeHtml(story.description) + '</p>',
