@@ -4,7 +4,7 @@
     "title": "The Quietly Complicated History of the Paper Clip",
     "description": "A long account of the small bent-wire object that keeps loose papers together, and the rather unremarkable problem it was invented to solve.",
     "published": "2026-12-12",
-    "readingTime": "5 minute read",
+    "readingTime": "7 minute read",
     "image": "images/paper-clips.svg",
     "imageAlt": "Sepia illustration of several bent-wire paper clips resting on old paper",
     "sections": [
@@ -49,6 +49,13 @@
           "The paper clip is a reminder that histories of ordinary objects are often histories of competing designs rather than a clean line from one inventor to one modern product. Patents record particular proposals. Advertisements reveal when companies began selling particular forms. Surviving examples show what people actually kept. Each source answers a different question, and none of them alone provides a complete account of how a familiar object became familiar.",
           "There are also reasons why the paper clip's history can seem smaller than it is. It is inexpensive, easily lost and rarely treated as a collectible. A clip is not usually saved with the same care as a letter, a desk or a machine. Yet its success is visible in how little attention it needs. The paper clip has remained useful because it performs one task with very little fuss. It holds a few sheets together and asks for no further recognition."
         ]
+      },
+      {
+        "heading": "The clip is not always kind to old paper",
+        "paragraphs": [
+          "The paper clip's usefulness in a working office does not make it an ideal object for the long-term storage of historical documents. The Smithsonian Institution Archives has described how ordinary steel fasteners can rust when exposed to moisture and transfer corrosion stains to paper. A clip that was once useful for keeping a file together can leave a dark mark long after the original administrative task has been forgotten.",
+          "Archivists therefore treat fasteners as part of a document's conservation history. A tight clip can leave an indentation, and a corroding clip can cause stains or weak points that make paper more likely to tear. The Smithsonian's preservation advice recommends removing bulky or actively damaging attachments carefully, rather than assuming that every familiar office supply is harmless. The paper clip has a very different reputation in a stationery drawer from the one it has in a conservation laboratory."
+        ]
       }
     ],
     "sources": [
@@ -67,6 +74,10 @@
       {
         "title": "Google Patents — Erlman J. Wright, US Patent 193,389 (1877)",
         "url": "https://patents.google.com/patent/US193389A/en"
+      },
+      {
+        "title": "Smithsonian Institution Archives — Inappropriate Attachments: When Good Intentions Go Bad!",
+        "url": "https://siarchives.si.edu/blog/inappropriate-attachments-when-good-intentions-go-bad-gallery-horrors-part-ii"
       }
     ],
     "status": "published"
@@ -76,7 +87,7 @@
     "title": "The Surprisingly Long History of the Button",
     "description": "Buttons were around long before they became reliable clothing fasteners. Their earlier career was largely decorative, which is a perfectly respectable career for a small object.",
     "published": "2026-12-12",
-    "readingTime": "5 minute read",
+    "readingTime": "7 minute read",
     "image": "images/buttons.svg",
     "imageAlt": "Sepia illustration of two antique buttons with engraved decoration and thread holes",
     "sections": [
@@ -128,6 +139,13 @@
           "The button's history is not a straight progression from decoration to usefulness and then to mass production. Its different roles overlapped. Buttons could be ornaments, status symbols, practical fasteners and clues for historians at the same time. Their forms changed as clothing changed, and clothing changed as materials, manufacturing and taste changed. The button was carried along by all of these developments without becoming especially complicated to use.",
           "Today, a button is still a small, usually inexpensive object that does not require much explanation. It is easy to replace, easy to overlook and easy to lose in a drawer. Its ordinary appearance conceals a long record of craft and clothing history. The next time one falls off a shirt, it may be worth remembering that this very small inconvenience has been part of human life in one form or another for a very long time."
         ]
+      },
+      {
+        "heading": "Buttons could be miniature works of display",
+        "paragraphs": [
+          "The decorative role of buttons did not disappear when buttonholes made them useful fasteners. In the eighteenth century, button design could become elaborate in its own right. Cooper Hewitt's account of its button collections describes the period as an especially fertile one for button design, with makers using materials such as jewels, gold, porcelain, ivory, glass and shell. The objects were small, but they could display a level of craft that would be obvious to anyone standing close enough to examine a coat or waistcoat.",
+          "This is another reason that a button cannot be understood only as a mechanical fastening device. It was attached to clothing, but it could also signal the resources of the person wearing the garment and the skill of the maker who produced it. Some buttons were plain and practical; others were miniature decorative objects. The same basic form could belong to very different worlds of dress and display."
+        ]
       }
     ],
     "sources": [
@@ -159,7 +177,7 @@
     "title": "The Long and Uneventful History of the Wooden Spoon",
     "description": "A look at an everyday utensil, the wooden objects that surrounded it, and why so much of their history has quietly disappeared.",
     "published": "2026-12-12",
-    "readingTime": "8 minute read",
+    "readingTime": "7 minute read",
     "image": "images/wooden-spoons.svg",
     "imageAlt": "Sepia illustration of two old-fashioned wooden spoons",
     "sections": [
@@ -211,6 +229,13 @@
           "The wooden spoon has no simple origin story and no universally agreed inventor. Its history is dispersed across households, workshops, collections and archaeological sites. That may be why it is such a suitable subject for a deliberately slow account. Its story is not about one dramatic moment. It is about an ordinary material being turned into practical objects and used repeatedly in the work of preparing and eating food.",
           "The next time a wooden spoon is placed beside a cooking pot, it will probably not seem especially historical. That is entirely reasonable. Its value is practical, not theatrical. Yet objects like it make up much of the material world people have lived with, and the history of those objects is part of the history of daily life. The spoon has been useful for a very long time, and it has managed to do so without becoming particularly interesting to the people using it."
         ]
+      },
+      {
+        "heading": "The surviving spoon is only one part of the evidence",
+        "paragraphs": [
+          "A study of early medieval bone spoons from Winchester illustrates how much variety can sit inside the broad category of the spoon. The researchers describe six decorated bone spatulate spoons, some of which can be dated by their archaeological contexts to the eleventh century. The paper places them within a sequence of spoons extending from the late Roman period to the thirteenth century. These are bone rather than wooden objects, so they should not be treated as direct evidence for the construction of every wooden utensil. They do, however, help show that spoon forms and uses continued across a long period.",
+          "The researchers also distinguish between spoons made from more precious substances, which had primarily Christian ecclesiastical associations in the examples discussed, and the wooden and bone spoons of the eleventh century, which appear domestic from their archaeological contexts. That distinction is useful because it reminds us that a utensil's material and find location can change the questions historians ask about it. A spoon found in a household setting is part of a different story from one associated with a church treasure."
+        ]
       }
     ],
     "sources": [
@@ -240,7 +265,7 @@
     "published": "2026-12-20",
     "publishAt": "2026-12-20T04:30:00Z",
     "status": "scheduled",
-    "readingTime": "6 minute read",
+    "readingTime": "7 minute read",
     "image": "images/envelopes.svg",
     "imageAlt": "A sepia illustration of an unfolded paper envelope and a folded letter",
     "sections": [
@@ -286,6 +311,13 @@
           "An envelope carries information on its outside as well as protecting what is inside. It identifies a destination, may identify a sender, and can display postage or a postal marking. It also gives a letter a boundary: the message is not immediately visible to everyone handling it. The National Postal Museum notes that modern envelopes continue to provide privacy and security, while printed details can tell a receiver something about the contents and the sender.",
           "The form has changed very little at first glance. There is still a sheet cut into a shape, folded around a message, and closed with a flap. Yet the ordinary envelope is the result of postal reform, commercial stationery, patent experiments and manufacturing machinery. Its history is not especially dramatic. It is mostly a sequence of people trying to make a small piece of paper cheaper, faster and more reliable to fold."
         ]
+      },
+      {
+        "heading": "The printed envelope becomes a product of its own",
+        "paragraphs": [
+          "The envelope could also carry its postage already printed or embossed on the paper. The National Postal Museum records that the first printed stamped envelopes in the United States were issued on July 1, 1853. They were produced by private contractors and sold for the postage value plus the cost of manufacture. This made the envelope more than a neutral container: it could be a piece of postal stationery with its payment built into the object.",
+          "The museum's account of United States postal stamps also records a later example of the scale the industry could reach. Centennial envelopes were produced for the 1876 Philadelphia exposition, and more than nine million were sold, including a large quantity through the exposition's temporary post office. By then, envelope making was no longer simply a stationery clerk folding a few blanks by hand. It had become a manufacturing business serving a national postal system."
+        ]
       }
     ],
     "sources": [
@@ -312,6 +344,10 @@
       {
         "title": "UK National Archives — Victorian Envelopes",
         "url": "https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/victorians/victorian-envelopes/"
+      },
+      {
+        "title": "National Postal Museum — U.S. Postal Stamps and Postal Stationery",
+        "url": "https://postalmuseum.si.edu/us-postal-stamps"
       }
     ]
   },
@@ -322,7 +358,7 @@
     "published": "2026-12-27",
     "publishAt": "2026-12-27T04:30:00Z",
     "status": "scheduled",
-    "readingTime": "6 minute read",
+    "readingTime": "7 minute read",
     "image": "images/umbrella.svg",
     "imageAlt": "A sepia illustration of a folded umbrella and a small open parasol",
     "sections": [
@@ -374,6 +410,13 @@
           "The modern umbrella is usually judged by whether it opens, closes and survives the next gust of wind. Earlier examples had to meet similar practical requirements, even when their materials and decoration were more elaborate. A broken rib, a torn canopy or a loose handle could make an expensive object inconvenient. The fact that some museum examples survive with much of their original construction intact is part of what makes them unusual.",
           "The umbrella therefore occupies an ordinary place in daily life and an unusually rich place in the history of dress. Its story includes material experiments, fashionable display, changing outdoor habits and the work of manufacturers who had to make a folding object reliable. It is not necessary to imagine a single inventor or a single moment of invention to appreciate that history. The umbrella became familiar through use, adaptation and the gradual normalisation of carrying a little roof around."
         ]
+      },
+      {
+        "heading": "Some umbrellas refused to choose between sun and rain",
+        "paragraphs": [
+          "The distinction between umbrella and parasol was not always fixed by the object itself. The Met's collection includes a hybrid form described as an en tout cas, a style that could be used either as a parasol or as an umbrella. Its recorded date is 1920–29, and its design uses the duck as a decorative motif suited to an object associated with shedding water. The museum's description places it within a longer appetite for novelty in the umbrella and parasol trade.",
+          "A hybrid object of this kind is a useful reminder that everyday categories are often tidier than the objects themselves. A manufacturer could offer a design that crossed the line between sunshade and rain protection, while the handle, fabric and shape helped distinguish it from other accessories. The basic purpose remained practical, but there was still room for a little invention and decoration."
+        ]
       }
     ],
     "sources": [
@@ -396,6 +439,10 @@
       {
         "title": "The Metropolitan Museum of Art — Umbrella, Martin / Paragon, 1900–1915",
         "url": "https://www.metmuseum.org/art/collection/search/157224"
+      },
+      {
+        "title": "The Metropolitan Museum of Art — En tout cas, American, 1920–29",
+        "url": "https://www.metmuseum.org/art/collection/search/157180"
       }
     ]
   }
