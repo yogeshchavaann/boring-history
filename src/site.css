@@ -114,6 +114,17 @@ h1, h2, h3, p { margin-top: 0; }
   box-shadow: 3px 3px 0 var(--line);
 }
 
+.masthead nav .coffee-link {
+  background: var(--yellow);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+.masthead nav .coffee-link:hover {
+  background: #f1c84e;
+  color: var(--text);
+}
+
 .page-frame {
   width: min(100% - 48px, 1160px);
   margin: 0 auto;
@@ -391,7 +402,7 @@ a:focus-visible {
 }
 
 @media (max-width: 540px) {
-  .masthead nav a:not(:first-child) { display: none; }
+  .masthead nav a:not(:first-child):not(.coffee-link) { display: none; }
   .brand { font-size: 17px; gap: 8px; }
   .brandmark { width: 29px; height: 29px; }
   .masthead nav a { padding: 7px 10px; }
