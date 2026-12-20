@@ -264,7 +264,7 @@
     "description": "A history of the folded paper object that became ordinary only after postage rules, postal habits and machinery made it practical.",
     "published": "2026-12-20",
     "publishAt": "2026-12-20T04:30:00Z",
-    "status": "scheduled",
+    "status": "published",
     "readingTime": "7 minute read",
     "image": "images/envelopes.svg",
     "imageAlt": "A sepia illustration of an unfolded paper envelope and a folded letter",
@@ -349,7 +349,8 @@
         "title": "National Postal Museum — U.S. Postal Stamps and Postal Stationery",
         "url": "https://postalmuseum.si.edu/us-postal-stamps"
       }
-    ]
+    ],
+    "modified": "2026-12-20"
   },
   {
     "slug": "the-umbrella-as-a-fashionable-everyday-object",
